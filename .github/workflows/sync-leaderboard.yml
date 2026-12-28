@@ -2,8 +2,8 @@ name: sync-leaderboard
 
 on:
   schedule:
-    # 每 10 分钟从 ntfy 拉取成绩并重建公开榜；GitHub Actions 定时任务可能有几分钟延迟
-    - cron: '*/10 * * * *'
+    # v85：每 5 分钟兜底同步（主通道是 VM 每分钟推送 sync_lb.sh，Actions 只做备份）
+    - cron: '*/5 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -23,14 +23,16 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Rebuild leaderboard
-        run: python3 .github/scripts/update.py
+      - name: Rebuild leaderboard + exchange trades
+        run: |
+          python3 .github/scripts/update.py
+          python3 tools/sync_exchange.py
 
       - name: Commit snapshot
         run: |
           git config user.name "Starwheel Leaderboard Bot"
           git config user.email "starwheel-lb-bot@users.noreply.github.com"
-          git add data/leaderboard.json data/uids.json data/redeem.json
+          git add data/leaderboard.json data/uids.json data/redeem.json data/exchange_trades.json
           if git diff --cached --quiet; then
             echo "No leaderboard changes."
           else
