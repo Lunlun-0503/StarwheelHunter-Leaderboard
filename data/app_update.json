@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "versionCode": 82441,
-  "versionName": "82.45.3",
-  "apkUrl": "https://ghproxy.net/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v82.45.3/xinglun-hunter-82.45.3.apk",
+  "versionCode": 85000,
+  "versionName": "85.0.0",
+  "apkUrl": "https://ghproxy.net/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v85.0.0/xinglun-hunter-85.0.0.apk",
   "urls": [
-    "https://ghproxy.net/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v82.45.3/xinglun-hunter-82.45.3.apk",
-    "https://gh-proxy.com/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v82.45.3/xinglun-hunter-82.45.3.apk",
-    "https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v82.45.3/xinglun-hunter-82.45.3.apk"
+    "https://ghproxy.net/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v85.0.0/xinglun-hunter-85.0.0.apk",
+    "https://gh-proxy.com/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v85.0.0/xinglun-hunter-85.0.0.apk",
+    "https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v85.0.0/xinglun-hunter-85.0.0.apk"
   ],
-  "size": 15299086,
-  "sha256": "5009618b744bee825c10a878a22d5972b5074b4cc568ba045188c3fec46089f7",
-  "notes": "v82.45.3 冷更：整包下载进度/失败原因/重试/多线路手动下载可见，修复旧版只提示已弹窗却收不到安装包的问题；覆盖安装保留存档。",
+  "size": 24515086,
+  "sha256": "b78981ff3e8f304a1ebff0ada723425a207097c93925652449cdd3e49fcbcec4",
+  "notes": "v85.0.0：①活动大厅上线——七日签到（第7天领齐天大圣皮肤）+ 全服副本Boss战（全服共讨卡俄斯，伤害计入全服血池）；②星轮联赛改竞技场：报名后按战力1v1挑对手打12场（胜+3/负+1）；③寄卖行AI挂单压到≤3单，玩家可互买互卖；加码台简洁三档押注；④行囊物品可销毁；⑤新增星轮交易所（开户需>5000万金币），全服成交记录实时同步并后台落盘（最多100条），后台控制器可改股市行情；⑥取消碎片/庄家核心/命运转轮；取消皮肤预览，限定橱窗高级皮肤放大2.5倍；⑦战斗钻石爆率下调，战斗掉落少量金币；⑧角色主页新增称号开关；⑨排行榜分钟级同步；后台控制器下发提速",
   "force": false,
-  "publishedAt": "2026-12-27T03:42:55+08:00",
-  "tag": "app-v82.45.3",
-  "asset": "xinglun-hunter-82.45.3.apk"
+  "publishedAt": "2026-12-29T01:34:33+08:00",
+  "tag": "app-v85.0.0",
+  "asset": "xinglun-hunter-85.0.0.apk"
 }
