@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "versionCode": 85000,
-  "versionName": "85.0.0",
-  "apkUrl": "https://ghproxy.net/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v85.0.0/xinglun-hunter-85.0.0.apk",
+  "versionCode": 86000,
+  "versionName": "86.0.0",
+  "apkUrl": "https://nanj3504-dotcom.github.io/StarwheelHunter-Leaderboard/apk/xinglun-hunter-86.0.0.apk",
   "urls": [
-    "https://ghproxy.net/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v85.0.0/xinglun-hunter-85.0.0.apk",
-    "https://gh-proxy.com/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v85.0.0/xinglun-hunter-85.0.0.apk",
-    "https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v85.0.0/xinglun-hunter-85.0.0.apk"
+    "https://nanj3504-dotcom.github.io/StarwheelHunter-Leaderboard/apk/xinglun-hunter-86.0.0.apk",
+    "https://ghproxy.net/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.0.0/xinglun-hunter-86.0.0.apk",
+    "https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.0.0/xinglun-hunter-86.0.0.apk"
   ],
-  "size": 24515086,
-  "sha256": "b78981ff3e8f304a1ebff0ada723425a207097c93925652449cdd3e49fcbcec4",
-  "notes": "v85.0.0：①活动大厅上线——七日签到（第7天领齐天大圣皮肤）+ 全服副本Boss战（全服共讨卡俄斯，伤害计入全服血池）；②星轮联赛改竞技场：报名后按战力1v1挑对手打12场（胜+3/负+1）；③寄卖行AI挂单压到≤3单，玩家可互买互卖；加码台简洁三档押注；④行囊物品可销毁；⑤新增星轮交易所（开户需>5000万金币），全服成交记录实时同步并后台落盘（最多100条），后台控制器可改股市行情；⑥取消碎片/庄家核心/命运转轮；取消皮肤预览，限定橱窗高级皮肤放大2.5倍；⑦战斗钻石爆率下调，战斗掉落少量金币；⑧角色主页新增称号开关；⑨排行榜分钟级同步；后台控制器下发提速",
+  "size": 24547854,
+  "sha256": "5e3f98601d89e6a92036d562a28b69197c3207b7ae8aed39d0d216b631827534",
+  "notes": "v86.0.0：公会系统（加入/888钻创建/捐金币升级）· 角色主页战力构成七途 · 永久强化封顶 · 传奇风排版 · 公告条与快捷条遮挡修复 · 残晶商店/交易所事件/自定义注码/全服榜签名/金币回收",
   "force": false,
-  "publishedAt": "2026-12-29T01:34:33+08:00",
-  "tag": "app-v85.0.0",
-  "asset": "xinglun-hunter-85.0.0.apk"
+  "publishedAt": "2026-12-29T02:02:36+08:00",
+  "tag": "app-v86.0.0",
+  "asset": "xinglun-hunter-86.0.0.apk"
 }
