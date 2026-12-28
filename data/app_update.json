@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "versionCode": 86100,
-  "versionName": "86.1.0",
-  "apkUrl": "https://nanj3504-dotcom.github.io/StarwheelHunter-Leaderboard/apk/xinglun-hunter-86.1.0.apk",
+  "versionCode": 86200,
+  "versionName": "86.2.0",
+  "apkUrl": "https://nanj3504-dotcom.github.io/StarwheelHunter-Leaderboard/apk/xinglun-hunter-86.2.0.apk",
   "urls": [
-    "https://nanj3504-dotcom.github.io/StarwheelHunter-Leaderboard/apk/xinglun-hunter-86.1.0.apk"
+    "https://nanj3504-dotcom.github.io/StarwheelHunter-Leaderboard/apk/xinglun-hunter-86.2.0.apk"
   ],
-  "size": 24556046,
-  "sha256": "e529027bc0f2d9bd27b32659fd192203e0e9715add1aa611adfa3f04f732a9e1",
-  "notes": "v86.1.0：同步提速（方案一）—— 排行榜/UID/兑换码多线路并行竞速 2.5 秒超时、去掉会 403 的 api.github.com；系统公告/交易所/全服市场/全服Boss 改 SSE 长连接秒级推送（断线自动重连，轮询降为 60 秒兜底）；切回游戏立即刷新。修复：副本「残晶商店」按钮点不到、顶栏残留「核心·彩虹/碎片」、联赛「上期结算/本周已打完」被隐藏、旧存档永久强化超封顶部分不再生效、NPC 公会成员误称「我（会长）」、加入/创建/捐贡/退出公会后战力立即刷新",
+  "size": 24560142,
+  "sha256": "3595907a37a5d02d629487cac0bcaf1fdde0431d89ea4996b4fd9eab87ce84cc",
+  "notes": "v86.2.0：联机直连提速包（方案 A）—— 1) 新增双栈 STUN（IPv6 可打洞）、候选边收集边发（trickle ICE）建连更快、重发/重建间隔缩短；2) 状态同步 30Hz 采样且变化才发，改用紧凑格式（旧版客户端仍可互通）；3) 开火同步 180ms→40ms、怪物受击 60ms 合批上报；4) 世界快照瘦身：普通怪 10Hz / 有 Boss 15Hz、外观只随新怪发一次、视野半径 1500→1200、同屏上限 42→30。国内低延迟中继（方案 B）暂未启用，本包为纯客户端优化，所有玩家更新后互通即生效",
   "force": false,
-  "publishedAt": "2026-12-29T02:27:50+08:00",
-  "tag": "app-v86.1.0",
-  "asset": "xinglun-hunter-86.1.0.apk"
+  "publishedAt": "2026-12-29T02:46:52+08:00",
+  "tag": "app-v86.2.0",
+  "asset": "xinglun-hunter-86.2.0.apk"
 }
