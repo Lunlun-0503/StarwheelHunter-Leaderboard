@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "versionCode": 86000,
-  "versionName": "86.0.0",
-  "apkUrl": "https://nanj3504-dotcom.github.io/StarwheelHunter-Leaderboard/apk/xinglun-hunter-86.0.0.apk",
+  "versionCode": 86100,
+  "versionName": "86.1.0",
+  "apkUrl": "https://nanj3504-dotcom.github.io/StarwheelHunter-Leaderboard/apk/xinglun-hunter-86.1.0.apk",
   "urls": [
-    "https://nanj3504-dotcom.github.io/StarwheelHunter-Leaderboard/apk/xinglun-hunter-86.0.0.apk"
+    "https://nanj3504-dotcom.github.io/StarwheelHunter-Leaderboard/apk/xinglun-hunter-86.1.0.apk"
   ],
-  "size": 24547854,
-  "sha256": "5e3f98601d89e6a92036d562a28b69197c3207b7ae8aed39d0d216b631827534",
-  "notes": "v86.0.0：公会系统（加入/888钻创建/捐金币升级）· 角色主页战力构成七途 · 永久强化封顶 · 传奇风排版 · 公告条与快捷条遮挡修复 · 残晶商店/交易所事件/自定义注码/全服榜签名/金币回收",
+  "size": 24556046,
+  "sha256": "e529027bc0f2d9bd27b32659fd192203e0e9715add1aa611adfa3f04f732a9e1",
+  "notes": "v86.1.0：同步提速（方案一）—— 排行榜/UID/兑换码多线路并行竞速 2.5 秒超时、去掉会 403 的 api.github.com；系统公告/交易所/全服市场/全服Boss 改 SSE 长连接秒级推送（断线自动重连，轮询降为 60 秒兜底）；切回游戏立即刷新。修复：副本「残晶商店」按钮点不到、顶栏残留「核心·彩虹/碎片」、联赛「上期结算/本周已打完」被隐藏、旧存档永久强化超封顶部分不再生效、NPC 公会成员误称「我（会长）」、加入/创建/捐贡/退出公会后战力立即刷新",
   "force": false,
-  "publishedAt": "2026-12-29T02:02:36+08:00",
-  "tag": "app-v86.0.0",
-  "asset": "xinglun-hunter-86.0.0.apk"
+  "publishedAt": "2026-12-29T02:27:50+08:00",
+  "tag": "app-v86.1.0",
+  "asset": "xinglun-hunter-86.1.0.apk"
 }
