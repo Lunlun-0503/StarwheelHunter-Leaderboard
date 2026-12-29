@@ -1,21 +1,33 @@
-{
-  "schema": 1,
-  "versionCode": 86205,
-  "versionName": "86.2.5",
-  "apkUrl": "https://ghproxy.net/https://github.com/lunlun-0503/StarwheelHunter-Leaderboard/releases/download/app-v86.2.5/xinglun-hunter-86.2.5.apk",
-  "urls": [
-    "https://ghproxy.net/https://github.com/lunlun-0503/StarwheelHunter-Leaderboard/releases/download/app-v86.2.5/xinglun-hunter-86.2.5.apk",
-    "https://gh-proxy.com/https://github.com/lunlun-0503/StarwheelHunter-Leaderboard/releases/download/app-v86.2.5/xinglun-hunter-86.2.5.apk",
-    "https://github.com/lunlun-0503/StarwheelHunter-Leaderboard/releases/download/app-v86.2.5/xinglun-hunter-86.2.5.apk",
-    "https://ghproxy.net/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.5/xinglun-hunter-86.2.5.apk",
-    "https://gh-proxy.com/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.5/xinglun-hunter-86.2.5.apk",
-    "https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.5/xinglun-hunter-86.2.5.apk"
-  ],
-  "size": 24605198,
-  "sha256": "0fef1b7fecd2353c109e9462aa8f3f5fddc69f20802a8937265417f10006fc16",
-  "notes": "v86.2.5：数据服务迁移至新仓库（界面与玩法无改动）。安装后自动连新地址；迁移切换期间榜单读取可能短暂延迟。",
-  "force": true,
-  "publishedAt": "2026-12-29T19:55:15+08:00",
-  "tag": "app-v86.2.5",
-  "asset": "xinglun-hunter-86.2.5.apk"
-}
+ewogICJzY2hlbWEiOiAxLAogICJ2ZXJzaW9uQ29kZSI6IDg2MjA1LAogICJ2
+ZXJzaW9uTmFtZSI6ICI4Ni4yLjUiLAogICJhcGtVcmwiOiAiaHR0cHM6Ly9n
+aHByb3h5Lm5ldC9odHRwczovL2dpdGh1Yi5jb20vbHVubHVuLTA1MDMvU3Rh
+cndoZWVsSHVudGVyLUxlYWRlcmJvYXJkL3JlbGVhc2VzL2Rvd25sb2FkL2Fw
+cC12ODYuMi41L3hpbmdsdW4taHVudGVyLTg2LjIuNS5hcGsiLAogICJ1cmxz
+IjogWwogICAgImh0dHBzOi8vZ2hwcm94eS5uZXQvaHR0cHM6Ly9naXRodWIu
+Y29tL2x1bmx1bi0wNTAzL1N0YXJ3aGVlbEh1bnRlci1MZWFkZXJib2FyZC9y
+ZWxlYXNlcy9kb3dubG9hZC9hcHAtdjg2LjIuNS94aW5nbHVuLWh1bnRlci04
+Ni4yLjUuYXBrIiwKICAgICJodHRwczovL2doLXByb3h5LmNvbS9odHRwczov
+L2dpdGh1Yi5jb20vbHVubHVuLTA1MDMvU3RhcndoZWVsSHVudGVyLUxlYWRl
+cmJvYXJkL3JlbGVhc2VzL2Rvd25sb2FkL2FwcC12ODYuMi41L3hpbmdsdW4t
+aHVudGVyLTg2LjIuNS5hcGsiLAogICAgImh0dHBzOi8vZ2l0aHViLmNvbS9s
+dW5sdW4tMDUwMy9TdGFyd2hlZWxIdW50ZXItTGVhZGVyYm9hcmQvcmVsZWFz
+ZXMvZG93bmxvYWQvYXBwLXY4Ni4yLjUveGluZ2x1bi1odW50ZXItODYuMi41
+LmFwayIsCiAgICAiaHR0cHM6Ly9naHByb3h5Lm5ldC9odHRwczovL2dpdGh1
+Yi5jb20vbmFuajM1MDQtZG90Y29tL1N0YXJ3aGVlbEh1bnRlci1MZWFkZXJi
+b2FyZC9yZWxlYXNlcy9kb3dubG9hZC9hcHAtdjg2LjIuNS94aW5nbHVuLWh1
+bnRlci04Ni4yLjUuYXBrIiwKICAgICJodHRwczovL2doLXByb3h5LmNvbS9o
+dHRwczovL2dpdGh1Yi5jb20vbmFuajM1MDQtZG90Y29tL1N0YXJ3aGVlbEh1
+bnRlci1MZWFkZXJib2FyZC9yZWxlYXNlcy9kb3dubG9hZC9hcHAtdjg2LjIu
+NS94aW5nbHVuLWh1bnRlci04Ni4yLjUuYXBrIiwKICAgICJodHRwczovL2dp
+dGh1Yi5jb20vbmFuajM1MDQtZG90Y29tL1N0YXJ3aGVlbEh1bnRlci1MZWFk
+ZXJib2FyZC9yZWxlYXNlcy9kb3dubG9hZC9hcHAtdjg2LjIuNS94aW5nbHVu
+LWh1bnRlci04Ni4yLjUuYXBrIgogIF0sCiAgInNpemUiOiAyNDYwNTE5OCwK
+ICAic2hhMjU2IjogIjBmZWYxYjdmZWNkMjM1M2MxMDllOTQ2MmFhOGYzZjVm
+ZGRjNjlmMjA4MDJhODkzNzI2NTQxN2YxMDAwNmZjMTYiLAogICJub3RlcyI6
+ICJ2ODYuMi4177ya5pWw5o2u5pyN5Yqh6L+B56e76Iez5paw5LuT5bqT77yI
+55WM6Z2i5LiO546p5rOV5peg5pS55Yqo77yJ44CC5a6J6KOF5ZCO6Ieq5Yqo
+6L+e5paw5Zyw5Z2A77yb6L+B56e75YiH5o2i5pyf6Ze05qac5Y2V6K+75Y+W
+5Y+v6IO955+t5pqC5bu26L+f44CCIiwKICAiZm9yY2UiOiB0cnVlLAogICJw
+dWJsaXNoZWRBdCI6ICIyMDI2LTEyLTI5VDE5OjU1OjE1KzA4OjAwIiwKICAi
+dGFnIjogImFwcC12ODYuMi41IiwKICAiYXNzZXQiOiAieGluZ2x1bi1odW50
+ZXItODYuMi41LmFwayIKfQ==
