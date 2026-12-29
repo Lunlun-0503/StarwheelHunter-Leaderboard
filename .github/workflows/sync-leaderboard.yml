@@ -2,16 +2,21 @@ name: sync-leaderboard
 
 on:
   schedule:
-    # v85：每 5 分钟兜底同步（主通道是 VM 每分钟推送 sync_lb.sh，Actions 只做备份）
+    # 每 5 分钟兜底拉起；真正“每分钟同步”靠下面的长任务循环持续跑
     - cron: '*/5 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: sync-leaderboard
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -23,19 +28,23 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Rebuild leaderboard + exchange trades
-        run: |
-          python3 .github/scripts/update.py
-          python3 tools/sync_exchange.py
-
-      - name: Commit snapshot
+      - name: Sync loop (每分钟一轮，约 5.5 小时后自动换班)
         run: |
           git config user.name "Starwheel Leaderboard Bot"
           git config user.email "starwheel-lb-bot@users.noreply.github.com"
-          git add data/leaderboard.json data/uids.json data/redeem.json data/exchange_trades.json
-          if git diff --cached --quiet; then
-            echo "No leaderboard changes."
-          else
-            git commit -m "sync leaderboard $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            git push
-          fi
+          for i in $(seq 1 320); do
+            if python3 .github/scripts/update.py; then
+              python3 tools/sync_exchange.py || echo "sync_exchange.py failed, retry next minute"
+              git add data/leaderboard.json data/uids.json data/redeem.json data/exchange_trades.json
+              if git diff --cached --quiet; then
+                echo "[$i] no leaderboard changes"
+              else
+                git commit -m "sync leaderboard $(date -u +%Y-%m-%dT%H:%M:%SZ)" || true
+                git pull --rebase origin main >/dev/null 2>&1 || git rebase --abort || true
+                git push || (git pull --rebase origin main >/dev/null 2>&1 && git push) || echo "push failed, retry next minute"
+              fi
+            else
+              echo "[$i] update.py failed, retry next minute"
+            fi
+            sleep 60
+          done
