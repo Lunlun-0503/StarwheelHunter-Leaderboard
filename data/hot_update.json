@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "ver": "86.4.17",
- "verNum": 864017,
- "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.17/xinglun-hot-86.4.17.pkg",
+ "ver": "86.4.18",
+ "verNum": 864018,
+ "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.18/xinglun-hot-86.4.18.pkg",
  "urls": [
-  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.17/xinglun-hot-86.4.17.pkg",
-  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.17/xinglun-hot-86.4.17.pkg",
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.17/xinglun-hot-86.4.17.pkg"
+  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.18/xinglun-hot-86.4.18.pkg",
+  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.18/xinglun-hot-86.4.18.pkg",
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.18/xinglun-hot-86.4.18.pkg"
  ],
- "size": 26745043,
- "sha256": "0581067e945acfed5e6c29aa1807f504102a1ca9960630d153a9a017b4e73f02",
- "notes": "v86.4.17 新增专属软件图标（星轮 + 猎手）",
+ "size": 26711273,
+ "sha256": "a79370716f4fefe50783b9e3da17b4cc86d7cee4bbffa563886f0cb0dc275905",
+ "notes": "v86.4.18 更换专属软件图标（星轮 + 猎手）· 游戏内容零改动",
  "minShell": 86205,
- "publishedAt": "2026-12-30T05:53:00Z",
- "tag": "hot-v86.4.17",
- "asset": "xinglun-hot-86.4.17.pkg"
+ "publishedAt": "2026-12-30T05:55:00Z",
+ "tag": "hot-v86.4.18",
+ "asset": "xinglun-hot-86.4.18.pkg"
 }
