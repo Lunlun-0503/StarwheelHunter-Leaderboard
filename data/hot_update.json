@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "ver": "86.4.19",
- "verNum": 864019,
- "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.19/xinglun-hot-86.4.19.pkg",
+ "ver": "86.4.20",
+ "verNum": 864020,
+ "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.20/xinglun-hot-86.4.20.pkg",
  "urls": [
-  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.19/xinglun-hot-86.4.19.pkg",
-  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.19/xinglun-hot-86.4.19.pkg",
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.19/xinglun-hot-86.4.19.pkg"
+  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.20/xinglun-hot-86.4.20.pkg",
+  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.20/xinglun-hot-86.4.20.pkg",
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.20/xinglun-hot-86.4.20.pkg"
  ],
- "size": 26711648,
- "sha256": "698f3025f7656f1da2afe0455db9cfb6f24d0cf23861d7cb5f3ba9e068208cae",
- "notes": "v86.4.19 主城光圈整体抬高，下沿到人物腰部",
+ "size": 26712979,
+ "sha256": "9c58780c4cabc79ecc755677676059239cc28ba672d17ed70addb488016af528",
+ "notes": "v86.4.20 光圈下移到大腿 · 排行榜改身价榜（金币+筹码）",
  "minShell": 86205,
- "publishedAt": "2026-12-30T06:00:00Z",
- "tag": "hot-v86.4.19",
- "asset": "xinglun-hot-86.4.19.pkg"
+ "publishedAt": "2026-12-30T06:07:00Z",
+ "tag": "hot-v86.4.20",
+ "asset": "xinglun-hot-86.4.20.pkg"
 }
