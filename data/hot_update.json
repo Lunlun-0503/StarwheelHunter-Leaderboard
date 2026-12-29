@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "ver": "86.4.8",
- "verNum": 864008,
- "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.8/xinglun-hot-86.4.8.pkg",
+ "ver": "86.4.9",
+ "verNum": 864009,
+ "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.9/xinglun-hot-86.4.9.pkg",
  "urls": [
-  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.8/xinglun-hot-86.4.8.pkg",
-  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.8/xinglun-hot-86.4.8.pkg",
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.8/xinglun-hot-86.4.8.pkg"
+  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.9/xinglun-hot-86.4.9.pkg",
+  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.9/xinglun-hot-86.4.9.pkg",
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.9/xinglun-hot-86.4.9.pkg"
  ],
- "size": 26455878,
- "sha256": "8ff01a23a8b477554827ae31af9bf68749a0a5943a70da6c42920d2dd15ac05f",
- "notes": "v86.4.8：穿戴改成关节版——头/躯干/双臂/双腿分片绕关节转，走真迈步；肩髋关节点按皮肤配色发光；主城 118px",
+ "size": 26455536,
+ "sha256": "6fb37faa103689381da8115fe0673698173fc258ca75c6bf3b274a484d773547",
+ "notes": "v86.4.9：回到原版小人骨架，皮肤当戏服穿（金甲/长袍/鳞翼/兽面/武器按皮肤绘制），待机·走路·开火·技能动作与无皮肤时完全一致；去掉上一版多出来的第二份人像；体型回到原版大小。",
  "minShell": 86205,
- "publishedAt": "2026-12-30T04:38:45+08:00",
- "tag": "hot-v86.4.8",
- "asset": "xinglun-hot-86.4.8.pkg"
+ "publishedAt": "2026-12-29T20:53:25Z",
+ "tag": "hot-v86.4.9",
+ "asset": "xinglun-hot-86.4.9.pkg"
 }
