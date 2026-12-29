@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-29T21:17:42.655Z",
+  "updatedAt": "2026-12-29T21:21:42.051Z",
   "codes": {
     "XL6-P9ND-JZLA": {
       "title": "全服事故补偿",
@@ -1379,6 +1379,20 @@
       "maxUses": 1,
       "expiresAt": 0,
       "createdAt": 1798579061430
+    },
+    "XH-H7HQ-QAX6": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 0,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798579300557
     }
   },
   "used": {
