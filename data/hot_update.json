@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "ver": "86.4.2",
- "verNum": 864002,
- "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.2/xinglun-hot-86.4.2.pkg",
+ "ver": "86.4.3",
+ "verNum": 864003,
+ "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.3/xinglun-hot-86.4.3.pkg",
  "urls": [
-  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.2/xinglun-hot-86.4.2.pkg",
-  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.2/xinglun-hot-86.4.2.pkg",
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.2/xinglun-hot-86.4.2.pkg"
+  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.3/xinglun-hot-86.4.3.pkg",
+  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.3/xinglun-hot-86.4.3.pkg",
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.3/xinglun-hot-86.4.3.pkg"
  ],
- "size": 24419160,
- "sha256": "187e135f1aa2fc5e6f2b0928d807e1e47e53169645a6193187471209f05e8aa4",
- "notes": "v86.4.2：赌场大厅人物缩小一半；脚下换成旋转发光光环素材（隐藏紫/SSR金/其余白），人物站在圈内；走动流光改为细光线+更小星屑",
+ "size": 24420921,
+ "sha256": "d69476aed7161b985e0caa8200170b06d73d52e01b54efa00fbc2310941b4e8b",
+ "notes": "v86.4.3：主城人物 2→1.55 倍；穿戴皮肤改用抽奖卡面原画立绘（外貌/神态/自带特效一致），走动起伏+光环随皮肤配色",
  "minShell": 86205,
- "publishedAt": "2026-12-30T03:39:57+08:00",
- "tag": "hot-v86.4.2",
- "asset": "xinglun-hot-86.4.2.pkg"
+ "publishedAt": "2026-12-30T03:49:55+08:00",
+ "tag": "hot-v86.4.3",
+ "asset": "xinglun-hot-86.4.3.pkg"
 }
