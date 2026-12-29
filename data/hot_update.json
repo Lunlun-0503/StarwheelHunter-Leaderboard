@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "ver": "86.2.6",
- "verNum": 862006,
- "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.6/xinglun-hot-86.2.6.pkg",
+ "ver": "86.2.7",
+ "verNum": 862007,
+ "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.7/xinglun-hot-86.2.7.pkg",
  "urls": [
-  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.6/xinglun-hot-86.2.6.pkg",
-  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.6/xinglun-hot-86.2.6.pkg",
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.6/xinglun-hot-86.2.6.pkg"
+  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.7/xinglun-hot-86.2.7.pkg",
+  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.7/xinglun-hot-86.2.7.pkg",
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.7/xinglun-hot-86.2.7.pkg"
  ],
- "size": 24131886,
- "sha256": "3981cbefc9c44a8dfa5e96f33d678ab2fc935ba8d9b0c85c82519d81f4ed8fb4",
- "notes": "v86.2.6：兑换码正式支持「星轮夜·钻石」与「星辉」发放（钻石进星轮夜钱包、星辉进限定橱窗抽卡池），修掉 82.x 旧热更把 86 主体降级的问题",
+ "size": 24132041,
+ "sha256": "3087ffa52ee987ea601513037ea899d7ba284e4c0ae985daeab5be9dbad0b654",
+ "notes": "v86.2.7：兑换码支持钻石/星辉；新增“只锁旧版”维护标记（新版内容自动豁免）",
  "minShell": 86205,
- "publishedAt": "2026-12-30T00:56:33+08:00",
- "tag": "hot-v86.2.6",
- "asset": "xinglun-hot-86.2.6.pkg"
+ "publishedAt": "2026-12-30T01:10:31+08:00",
+ "tag": "hot-v86.2.7",
+ "asset": "xinglun-hot-86.2.7.pkg"
 }
