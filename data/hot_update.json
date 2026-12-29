@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "ver": "86.4.14",
- "verNum": 864014,
- "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.14/xinglun-hot-86.4.14.pkg",
+ "ver": "86.4.15",
+ "verNum": 864015,
+ "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.15/xinglun-hot-86.4.15.pkg",
  "urls": [
-  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.14/xinglun-hot-86.4.14.pkg",
-  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.14/xinglun-hot-86.4.14.pkg",
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.14/xinglun-hot-86.4.14.pkg"
+  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.15/xinglun-hot-86.4.15.pkg",
+  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.15/xinglun-hot-86.4.15.pkg",
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.15/xinglun-hot-86.4.15.pkg"
  ],
- "size": 26546299,
- "sha256": "9bfd6b9c9d8595608185c7afc23b00d0e6e047919f4f16f701124b358e65b695",
- "notes": "v86.4.14：主城人物缩到 1.275（缩小一半），光环缩到 307（缩小 1.5 倍），人物仍居中于环内。",
+ "size": 26546817,
+ "sha256": "5c233b6d80eb64abbc89ec6c2671ab74c3c8fbe4e32670cc7d1a4a29261da542",
+ "notes": "v86.4.15 主城人物再放大 0.5 倍 · 光环缩到一半紧贴人物",
  "minShell": 86205,
- "publishedAt": "2026-12-29T21:31:27Z",
- "tag": "hot-v86.4.14",
- "asset": "xinglun-hot-86.4.14.pkg"
+ "publishedAt": "2026-12-30T05:45:00Z",
+ "tag": "hot-v86.4.15",
+ "asset": "xinglun-hot-86.4.15.pkg"
 }
