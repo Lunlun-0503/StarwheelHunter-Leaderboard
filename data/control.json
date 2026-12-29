@@ -1,29 +1,29 @@
 {
   "schema": 1,
-  "seq": 56,
-  "updatedAt": "2026-12-28T16:44:37.466Z",
+  "seq": 1798562105226,
+  "updatedAt": "2026-12-29T16:35:05.226Z",
   "maintenance": {
     "on": false,
     "text": "服务器维护更新中，请稍后再回来。",
     "since": 0
   },
   "notice": {
-    "id": "n1798476249642",
-    "text": "！距离全新版本还剩12小时！",
-    "until": 1798479849642
+    "id": "",
+    "text": "",
+    "until": 0
   },
   "acts": {
     "bs": {
-      "on": true,
-      "mult": 100,
-      "startAt": 1798449335985,
-      "endAt": 1798449935985
+      "on": false,
+      "mult": 50,
+      "startAt": 0,
+      "endAt": 0
     },
     "coin": {
-      "on": true,
-      "mul": 3,
-      "startAt": 1798304791049,
-      "endAt": 1798305391049
+      "on": false,
+      "mul": 2,
+      "startAt": 0,
+      "endAt": 0
     }
   }
 }
