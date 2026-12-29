@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "versionCode": 86203,
-  "versionName": "86.2.3",
-  "apkUrl": "https://ghproxy.net/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.3/xinglun-hunter-86.2.3.apk",
+  "versionCode": 86204,
+  "versionName": "86.2.4",
+  "apkUrl": "https://ghproxy.net/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.4/xinglun-hunter-86.2.4.apk",
   "urls": [
-    "https://ghproxy.net/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.3/xinglun-hunter-86.2.3.apk",
-    "https://gh-proxy.com/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.3/xinglun-hunter-86.2.3.apk",
-    "https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.3/xinglun-hunter-86.2.3.apk"
+    "https://ghproxy.net/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.4/xinglun-hunter-86.2.4.apk",
+    "https://gh-proxy.com/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.4/xinglun-hunter-86.2.4.apk",
+    "https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.4/xinglun-hunter-86.2.4.apk"
   ],
-  "size": 24592910,
-  "sha256": "334be3a8228e15f66a36ca8bd8df4851153308ef519d7b462b11176bdf5e814b",
-  "notes": "v86.2.3 强制更新：检测到新版自动后台下载（移动数据/WiFi均可），顶部实时显示下载进度，支持断点续传，完成后自动校验并唤起安装；修复更新日志打开报错、长文案挤出按钮。",
+  "size": 24605198,
+  "sha256": "0256960e27c47702cbf960de9d1557a5960b7dc42811149b51efe5b791948056",
+  "notes": "v86.2.4 更新：\n【单人裂隙副本】Boss 血量下调、玩家血量提升，射速/伤害/技能前摇与施法间隔放缓，阶段回血、核心破坏回血降低，不再一分钟暴毙；修复核心全破后本体无法被攻击的死锁；每日首次挑战失败可领安慰残晶。\n【星轮联赛竞技场】统一职业/阵营徽章，新增招式名、暴击飘字、受击抖动、血条延迟扣减、2倍速/跳过与胜负结算动画；战斗数值同比例放大10倍，胜负、积分、场次不变。",
   "force": true,
-  "publishedAt": "2026-12-29T14:25:06+08:00",
-  "tag": "app-v86.2.3",
-  "asset": "xinglun-hunter-86.2.3.apk"
+  "publishedAt": "2026-12-29T15:59:02+08:00",
+  "tag": "app-v86.2.4",
+  "asset": "xinglun-hunter-86.2.4.apk"
 }
