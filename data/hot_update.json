@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "ver": "86.4.6",
- "verNum": 864006,
- "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.6/xinglun-hot-86.4.6.pkg",
+ "ver": "86.4.7",
+ "verNum": 864007,
+ "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.7/xinglun-hot-86.4.7.pkg",
  "urls": [
-  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.6/xinglun-hot-86.4.6.pkg",
-  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.6/xinglun-hot-86.4.6.pkg",
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.6/xinglun-hot-86.4.6.pkg"
+  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.7/xinglun-hot-86.4.7.pkg",
+  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.7/xinglun-hot-86.4.7.pkg",
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.7/xinglun-hot-86.4.7.pkg"
  ],
- "size": 24425702,
- "sha256": "6f5309bd8f09271532d5aec02ca5758e7d7c251e1a9f604090e04a237e6f9523",
- "notes": "v86.4.6：主城角色 2.2 倍看清金甲/兽面/凤翅冠细节；肩肘手胯膝胸口按皮肤配色加关节流光与星屑，走路仍走骨架步态",
+ "size": 25856165,
+ "sha256": "3a0d80be8c5a579bec636027e03c320de4539be8749ddf99869d08d7d76490c1",
+ "notes": "v86.4.7：穿戴后长相=抽奖卡面；11 款隐藏皮肤 4 帧真实行走立绘（迈左腿/过渡/迈右腿/过渡）；主城 118px",
  "minShell": 86205,
- "publishedAt": "2026-12-30T04:07:40+08:00",
- "tag": "hot-v86.4.6",
- "asset": "xinglun-hot-86.4.6.pkg"
+ "publishedAt": "2026-12-30T04:28:10+08:00",
+ "tag": "hot-v86.4.7",
+ "asset": "xinglun-hot-86.4.7.pkg"
 }
