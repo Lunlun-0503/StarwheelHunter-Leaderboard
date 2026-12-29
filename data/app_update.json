@@ -1,19 +1,18 @@
 {
   "schema": 1,
-  "versionCode": 86202,
-  "versionName": "86.2.2",
-  "apkUrl": "https://ghproxy.net/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.2/xinglun-hunter-86.2.2.apk",
+  "versionCode": 86203,
+  "versionName": "86.2.3",
+  "apkUrl": "https://ghproxy.net/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.3/xinglun-hunter-86.2.3.apk",
   "urls": [
-    "https://ghproxy.net/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.2/xinglun-hunter-86.2.2.apk",
-    "https://gh-proxy.com/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.2/xinglun-hunter-86.2.2.apk",
-    "https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.2/xinglun-hunter-86.2.2.apk",
-    "https://nanj3504-dotcom.github.io/StarwheelHunter-Leaderboard/apk/xinglun-hunter-86.2.2.apk"
+    "https://ghproxy.net/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.3/xinglun-hunter-86.2.3.apk",
+    "https://gh-proxy.com/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.3/xinglun-hunter-86.2.3.apk",
+    "https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.3/xinglun-hunter-86.2.3.apk"
   ],
-  "size": 24584718,
-  "sha256": "31684fa8871cfbf7c9ccf1aaa90b2ad60cfea9fe4039e3849655bb8f33647705",
-  "notes": "v86.2.2 强制更新：\n① 全服讨伐 Boss 支持单人/组队（最多 4 人，血量随人数缩放），每人独立奖励；\n② 隐藏皮肤 0.2% 概率、1000 抽保底、9999 星辉自选兑换。\n下载后覆盖安装，存档保留。",
+  "size": 24592910,
+  "sha256": "334be3a8228e15f66a36ca8bd8df4851153308ef519d7b462b11176bdf5e814b",
+  "notes": "v86.2.3 强制更新：检测到新版自动后台下载（移动数据/WiFi均可），顶部实时显示下载进度，支持断点续传，完成后自动校验并唤起安装；修复更新日志打开报错、长文案挤出按钮。",
   "force": true,
-  "publishedAt": "2026-12-29T13:32:23+08:00",
-  "tag": "app-v86.2.2",
-  "asset": "xinglun-hunter-86.2.2.apk"
+  "publishedAt": "2026-12-29T14:25:06+08:00",
+  "tag": "app-v86.2.3",
+  "asset": "xinglun-hunter-86.2.3.apk"
 }
