@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-29T21:40:09.345Z",
+  "updatedAt": "2026-12-29T21:40:34.210Z",
   "codes": {
     "XL6-4AFV-C2WS": {
       "title": "老玩家专属补偿",
@@ -969,6 +969,20 @@
       "maxUses": 1,
       "expiresAt": 0,
       "createdAt": 1798580312320
+    },
+    "XH-L3TW-6STX": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 233,
+      "stardust": 11111,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798580433251
     },
     "XL6-GRLM-NSPL": {
       "title": "全服福利",
