@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-29T18:55:17.468Z",
+  "updatedAt": "2026-12-29T18:55:28.580Z",
   "codes": {
     "XL6-P9ND-JZLA": {
       "title": "全服事故补偿",
@@ -1185,8 +1185,8 @@
       "createdAt": 1798569608588
     },
     "XH-TQKD-AT5Z": {
-      "title": "全服福利：钻石200·星辉1万",
-      "note": "控制器发放",
+      "title": "全服福利",
+      "note": "",
       "gold": 0,
       "chips": 0,
       "shards": 0,
@@ -1196,7 +1196,7 @@
       "uids": [],
       "maxUses": 1,
       "expiresAt": 0,
-      "createdAt": 1798569787459
+      "createdAt": 1798569326408
     },
     "XH-59QT-KFFG": {
       "title": "全服福利",
@@ -1211,6 +1211,90 @@
       "maxUses": 1,
       "expiresAt": 0,
       "createdAt": 1798570000715
+    },
+    "XH-D7XG-AQQD": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569317457
+    },
+    "XH-PCTJ-9LVJ": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798568517551
+    },
+    "XH-RALG-FJAR": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798568463113
+    },
+    "XH-TZPW-TRAF": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798568460820
+    },
+    "XH-C8H2-XBKA": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798568458316
+    },
+    "XH-JYNH-RUZL": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798567218114
     }
   },
   "used": {
