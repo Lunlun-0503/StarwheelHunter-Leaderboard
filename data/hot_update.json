@@ -2,17 +2,17 @@
  "schema": 1,
  "ver": "86.3.1",
  "verNum": 863001,
- "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.1/xinglun-hot-86.3.1.pkg",
+ "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.1b/xinglun-hot-86.3.1.pkg",
  "urls": [
-  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.1/xinglun-hot-86.3.1.pkg",
-  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.1/xinglun-hot-86.3.1.pkg",
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.1/xinglun-hot-86.3.1.pkg"
+  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.1b/xinglun-hot-86.3.1.pkg",
+  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.1b/xinglun-hot-86.3.1.pkg",
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.1b/xinglun-hot-86.3.1.pkg"
  ],
  "size": 24133736,
- "sha256": "59f61d6c7a78ce2973b3b6ba1bca705b6476ef2a83088d3067fd522734d1cf2e",
- "notes": "v86.3.1：顶部更新提示条右上角新增✕，玩家可自行叉掉；叉掉后本版本不再弹，后台静默下载并在完成后自动重启生效",
+ "sha256": "335a22164df8d013a0801523da919cd08a152b245f0483b3bfdd2f5cae8b150d",
+ "notes": "v86.3.1：修复热更包解密（BAD_DECRYPT）；顶部更新提示条右上角新增✕，可自行叉掉，叉掉后本版本不再弹，后台仍静默下载并在完成后自动重启生效",
  "minShell": 86205,
- "publishedAt": "2026-12-30T01:41:49+08:00",
- "tag": "hot-v86.3.1",
+ "publishedAt": "2026-12-30T01:52:58+08:00",
+ "tag": "hot-v86.3.1b",
  "asset": "xinglun-hot-86.3.1.pkg"
 }
