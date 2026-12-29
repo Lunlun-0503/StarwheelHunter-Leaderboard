@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "ver": "86.4.11",
- "verNum": 864011,
- "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.11/xinglun-hot-86.4.11.pkg",
+ "ver": "86.4.12",
+ "verNum": 864012,
+ "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.12/xinglun-hot-86.4.12.pkg",
  "urls": [
-  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.11/xinglun-hot-86.4.11.pkg",
-  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.11/xinglun-hot-86.4.11.pkg",
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.11/xinglun-hot-86.4.11.pkg"
+  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.12/xinglun-hot-86.4.12.pkg",
+  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.12/xinglun-hot-86.4.12.pkg",
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.12/xinglun-hot-86.4.12.pkg"
  ],
- "size": 26459195,
- "sha256": "2afca0c519d3ad4eb22a8c3e82128ab64a790228deea7a9e7191667c63e18b84",
- "notes": "v86.4.11：深渊赌场里自己的人物放大 1.5 倍（0.60→0.90），皮肤光圈放大 3 倍（70→210），地面柔光与流光同比加粗。",
+ "size": 26545325,
+ "sha256": "aa8a584b5ca76eae2655c16e05b8c97c920cd516793619bace4288aae9f6c410",
+ "notes": "v86.4.12：主城人物放大 1.5 倍并落在光环正中心；光环改三色细环套叠（外顺/中逆/内顺）；深渊赌场同步。",
  "minShell": 86205,
- "publishedAt": "2026-12-29T21:10:49Z",
- "tag": "hot-v86.4.11",
- "asset": "xinglun-hot-86.4.11.pkg"
+ "publishedAt": "2026-12-29T21:16:13Z",
+ "tag": "hot-v86.4.12",
+ "asset": "xinglun-hot-86.4.12.pkg"
 }
