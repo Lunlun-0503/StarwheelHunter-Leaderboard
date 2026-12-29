@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "ver": "86.4.10",
- "verNum": 864010,
- "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.10/xinglun-hot-86.4.10.pkg",
+ "ver": "86.4.11",
+ "verNum": 864011,
+ "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.11/xinglun-hot-86.4.11.pkg",
  "urls": [
-  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.10/xinglun-hot-86.4.10.pkg",
-  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.10/xinglun-hot-86.4.10.pkg",
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.10/xinglun-hot-86.4.10.pkg"
+  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.11/xinglun-hot-86.4.11.pkg",
+  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.11/xinglun-hot-86.4.11.pkg",
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.11/xinglun-hot-86.4.11.pkg"
  ],
- "size": 26458745,
- "sha256": "bab3c57585e36f3655296cf45dd8d0c6adc0859701461d962b231c81a6d3d289",
- "notes": "v86.4.10：赌场大厅自己的人物放大；主城人物回原版大小、皮肤光环按比例放大；赏金大对决满屏爆奖去重滤镜/去毛玻璃/金币池化+段数减半，并加低帧自动降档，明显更顺。",
+ "size": 26459195,
+ "sha256": "2afca0c519d3ad4eb22a8c3e82128ab64a790228deea7a9e7191667c63e18b84",
+ "notes": "v86.4.11：深渊赌场里自己的人物放大 1.5 倍（0.60→0.90），皮肤光圈放大 3 倍（70→210），地面柔光与流光同比加粗。",
  "minShell": 86205,
- "publishedAt": "2026-12-29T21:04:23Z",
- "tag": "hot-v86.4.10",
- "asset": "xinglun-hot-86.4.10.pkg"
+ "publishedAt": "2026-12-29T21:10:49Z",
+ "tag": "hot-v86.4.11",
+ "asset": "xinglun-hot-86.4.11.pkg"
 }
