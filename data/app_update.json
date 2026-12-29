@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "versionCode": 86200,
-  "versionName": "86.2.0",
-  "apkUrl": "https://nanj3504-dotcom.github.io/StarwheelHunter-Leaderboard/apk/xinglun-hunter-86.2.0.apk",
+  "versionCode": 86201,
+  "versionName": "86.2.1",
+  "apkUrl": "https://nanj3504-dotcom.github.io/StarwheelHunter-Leaderboard/apk/xinglun-hunter-86.2.1.apk",
   "urls": [
-    "https://nanj3504-dotcom.github.io/StarwheelHunter-Leaderboard/apk/xinglun-hunter-86.2.0.apk"
+    "https://nanj3504-dotcom.github.io/StarwheelHunter-Leaderboard/apk/xinglun-hunter-86.2.1.apk"
   ],
-  "size": 24560142,
-  "sha256": "3595907a37a5d02d629487cac0bcaf1fdde0431d89ea4996b4fd9eab87ce84cc",
-  "notes": "v86.2.0：联机直连提速包（方案 A）—— 1) 新增双栈 STUN（IPv6 可打洞）、候选边收集边发（trickle ICE）建连更快、重发/重建间隔缩短；2) 状态同步 30Hz 采样且变化才发，改用紧凑格式（旧版客户端仍可互通）；3) 开火同步 180ms→40ms、怪物受击 60ms 合批上报；4) 世界快照瘦身：普通怪 10Hz / 有 Boss 15Hz、外观只随新怪发一次、视野半径 1500→1200、同屏上限 42→30。国内低延迟中继（方案 B）暂未启用，本包为纯客户端优化，所有玩家更新后互通即生效",
+  "size": 24564238,
+  "sha256": "5a14583fbea722c02ed83723bd1d24e89d5f55c97f4b723fbcae1b1f3a67bc03",
+  "notes": "v86.2.1：联机混房兼容与怪物视野优化 —— 1) 修复新旧版本混房时，新版玩家的怪物伤害在旧版房主处丢失：房主未升级时自动回退逐条上报；2) 同屏怪物改为优先保留离玩家最近的 30 只（Boss 全保留），避免近处怪被先到先得裁掉、反复重建。直连提速、紧凑状态、命中合批等 v86.2.0 优化保持不变",
   "force": false,
-  "publishedAt": "2026-12-29T02:46:52+08:00",
-  "tag": "app-v86.2.0",
-  "asset": "xinglun-hunter-86.2.0.apk"
+  "publishedAt": "2026-12-29T09:58:05+08:00",
+  "tag": "app-v86.2.1",
+  "asset": "xinglun-hunter-86.2.1.apk"
 }
