@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "ver": "86.3.5",
- "verNum": 863005,
- "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.5/xinglun-hot-86.3.5.pkg",
+ "ver": "86.3.6",
+ "verNum": 863006,
+ "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.6/xinglun-hot-86.3.6.pkg",
  "urls": [
-  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.5/xinglun-hot-86.3.5.pkg",
-  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.5/xinglun-hot-86.3.5.pkg",
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.5/xinglun-hot-86.3.5.pkg"
+  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.6/xinglun-hot-86.3.6.pkg",
+  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.6/xinglun-hot-86.3.6.pkg",
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.6/xinglun-hot-86.3.6.pkg"
  ],
- "size": 24136453,
- "sha256": "ddd70912e7fd4b20c3cbc8c3c2c1b5bb66247eb918a63fd4e72752c2ef7ca4ec",
- "notes": "v86.3.5：兑换码钻石/星辉到账并实时刷新限定橱窗与星辉兑隐藏；兑换成功飘字1.5秒渐隐",
+ "size": 24136527,
+ "sha256": "5bb98e0e15cc901d09ba3906af5e56180732a9af1e26d5e1f5821b1635047b03",
+ "notes": "v86.3.6：兑换码多线路改为取最新清单，避免镜像旧缓存把新码判成不存在",
  "minShell": 86205,
- "publishedAt": "2026-12-30T02:30:48+08:00",
- "tag": "hot-v86.3.5",
- "asset": "xinglun-hot-86.3.5.pkg"
+ "publishedAt": "2026-12-30T02:33:30+08:00",
+ "tag": "hot-v86.3.6",
+ "asset": "xinglun-hot-86.3.6.pkg"
 }
