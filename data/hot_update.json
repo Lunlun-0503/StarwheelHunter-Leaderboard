@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "ver": "86.2.7",
- "verNum": 862007,
- "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.7/xinglun-hot-86.2.7.pkg",
+ "ver": "86.2.8",
+ "verNum": 862008,
+ "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.8/xinglun-hot-86.2.8.pkg",
  "urls": [
-  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.7/xinglun-hot-86.2.7.pkg",
-  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.7/xinglun-hot-86.2.7.pkg",
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.7/xinglun-hot-86.2.7.pkg"
+  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.8/xinglun-hot-86.2.8.pkg",
+  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.8/xinglun-hot-86.2.8.pkg",
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.8/xinglun-hot-86.2.8.pkg"
  ],
  "size": 24132041,
- "sha256": "3087ffa52ee987ea601513037ea899d7ba284e4c0ae985daeab5be9dbad0b654",
- "notes": "v86.2.7：兑换码支持钻石/星辉；新增“只锁旧版”维护标记（新版内容自动豁免）",
+ "sha256": "642b7026b0bf969f9c1abea5dabb131b79a561690b0a98de20b731487d7a5b46",
+ "notes": "v86.2.8：更新检查/下载/校验全部后台静默，不再弹顶部进度条；仅“需要安装授权/下载失败”时提示",
  "minShell": 86205,
- "publishedAt": "2026-12-30T01:10:31+08:00",
- "tag": "hot-v86.2.7",
- "asset": "xinglun-hot-86.2.7.pkg"
+ "publishedAt": "2026-12-30T01:26:36+08:00",
+ "tag": "hot-v86.2.8",
+ "asset": "xinglun-hot-86.2.8.pkg"
 }
