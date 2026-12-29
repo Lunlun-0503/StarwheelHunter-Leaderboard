@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "ver": "86.4.4",
- "verNum": 864004,
- "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.4/xinglun-hot-86.4.4.pkg",
+ "ver": "86.4.5",
+ "verNum": 864005,
+ "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.5/xinglun-hot-86.4.5.pkg",
  "urls": [
-  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.4/xinglun-hot-86.4.4.pkg",
-  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.4/xinglun-hot-86.4.4.pkg",
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.4/xinglun-hot-86.4.4.pkg"
+  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.5/xinglun-hot-86.4.5.pkg",
+  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.5/xinglun-hot-86.4.5.pkg",
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.5/xinglun-hot-86.4.5.pkg"
  ],
- "size": 24423124,
- "sha256": "6220c8312d453418e7d91aa1ffd6301c1d85fb907e8071050ee52417f1242467",
- "notes": "v86.4.4：穿戴皮肤分段步态真的会走路（头肩稳/腰腿摆），脚底钉在落点上并加落脚阴影与踏步尘光，不再整图平移",
+ "size": 24423481,
+ "sha256": "df50b89ba0c32d81f64b69ccfb581fe03a092d43c14ca01ca007c13919a91d9a",
+ "notes": "v86.4.5：撤掉立绘左右横摆，主城与赌场恢复矢量骨架小人（抬腿迈步/摆臂的真实步态），主城 1.7 倍",
  "minShell": 86205,
- "publishedAt": "2026-12-30T03:55:32+08:00",
- "tag": "hot-v86.4.4",
- "asset": "xinglun-hot-86.4.4.pkg"
+ "publishedAt": "2026-12-30T03:59:56+08:00",
+ "tag": "hot-v86.4.5",
+ "asset": "xinglun-hot-86.4.5.pkg"
 }
