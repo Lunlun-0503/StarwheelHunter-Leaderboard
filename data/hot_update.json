@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "ver": "86.2.10",
- "verNum": 862210,
- "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.10/xinglun-hot-86.2.10.pkg",
+ "ver": "86.3.0",
+ "verNum": 863000,
+ "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.0/xinglun-hot-86.3.0.pkg",
  "urls": [
-  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.10/xinglun-hot-86.2.10.pkg",
-  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.10/xinglun-hot-86.2.10.pkg",
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.2.10/xinglun-hot-86.2.10.pkg"
+  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.0/xinglun-hot-86.3.0.pkg",
+  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.0/xinglun-hot-86.3.0.pkg",
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.3.0/xinglun-hot-86.3.0.pkg"
  ],
- "size": 24133010,
- "sha256": "0fdd236d4bc66ae376470c0be51e1bb8745adc6251ebff620ab2828103d653b8",
- "notes": "v86.2.10：发现新版本会弹窗并给出「立即下载」；玩家不理也会自动下载、自动重启，等于强制更新",
+ "size": 24133009,
+ "sha256": "88e2691436eb4a3deccd6846805a6d5faf352184861ad673d1f7f97931b8fcca",
+ "notes": "v86.3.0：发现新版本弹窗+「立即下载」手动入口；忽略也会自动下载、自动重启完成更新",
  "minShell": 86205,
- "publishedAt": "2026-12-30T01:30:20+08:00",
- "tag": "hot-v86.2.10",
- "asset": "xinglun-hot-86.2.10.pkg"
+ "publishedAt": "2026-12-30T01:36:15+08:00",
+ "tag": "hot-v86.3.0",
+ "asset": "xinglun-hot-86.3.0.pkg"
 }
