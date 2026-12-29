@@ -58,7 +58,7 @@ html,body{margin:0;min-height:100%;background:radial-gradient(900px 480px at 50%
   </div>
   <div class="meta"><span id="meta">读取 GitHub 榜单中…</span><button id="reload">↻ 刷新</button></div>
   <div class="list" id="list"><div class="empty">加载中…</div></div>
-  <div class="foot">数据来源：GitHub 仓库 <a href="https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard">nanj3504-dotcom/StarwheelHunter-Leaderboard</a><br>公开成绩自动同步至 GitHub 仓库 · 仅供《星轮猎手》玩家查看</div>
+  <div class="foot">数据来源：GitHub 仓库 <a href="https://github.com/lunlun-0503/StarwheelHunter-Leaderboard">lunlun-0503/StarwheelHunter-Leaderboard</a><br>公开成绩自动同步至 GitHub 仓库 · 仅供《星轮猎手》玩家查看</div>
 </div>
 <script>
 (function(){
@@ -67,7 +67,7 @@ html,body{margin:0;min-height:100%;background:radial-gradient(900px 480px at 50%
   function penaltyName(e){ var seed=String((e&&(e.cid||e.n))||''), h=2166136261; for(var i=0;i<seed.length;i++){ h^=seed.charCodeAt(i); h=Math.imul(h,16777619); } return '违规昵称'+(100000+((h>>>0)%900000)); }
   function uidTxt(e){ if(e && e.n){ var n=String(e.n); if(PENALTY_OLD[n]) return penaltyName(e); return n; } return (e && typeof e.u==='number' && e.u>=0) ? ('玩家 '+e.u) : '无名猎手'; }
   var KEY={stage:'f',profit:'p',power:'pw',forbes:'g'}, UNIT={stage:'关卡',profit:'筹码',power:'战力',forbes:'金币'}, SUB={stage:'TOP HUNTER',profit:'本周赌场盈利 · 每周一00:00重置 · 前50',power:'WAR GOD',forbes:'💰 金币总资产 · 实时前50 · 前十「大富豪」'};
-  var RAW='https://raw.githubusercontent.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/main/data/leaderboard.json';
+  var RAW='https://raw.githubusercontent.com/lunlun-0503/StarwheelHunter-Leaderboard/main/data/leaderboard.json';
   // v81.0 紧急修复：公开页直接拉取公共通道的实时成绩并与 GitHub 历史快照合并，不再依赖每 5 分钟一次的 Actions 同步；
   // 与游戏/同步脚本共用同一份测试机器人 cid 黑名单，旧临时 UID(<100000) 不再展示为正式号。
   var TOPIC='xl6_lb_v2_r8m4t2q9w5x3', HOSTS=['https://ntfy.envs.net','https://ntfy.mzte.de'];

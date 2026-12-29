@@ -1,18 +1,21 @@
 {
   "schema": 1,
-  "versionCode": 86204,
-  "versionName": "86.2.4",
-  "apkUrl": "https://ghproxy.net/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.4/xinglun-hunter-86.2.4.apk",
+  "versionCode": 86205,
+  "versionName": "86.2.5",
+  "apkUrl": "https://ghproxy.net/https://github.com/lunlun-0503/StarwheelHunter-Leaderboard/releases/download/app-v86.2.5/xinglun-hunter-86.2.5.apk",
   "urls": [
-    "https://ghproxy.net/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.4/xinglun-hunter-86.2.4.apk",
-    "https://gh-proxy.com/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.4/xinglun-hunter-86.2.4.apk",
-    "https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.4/xinglun-hunter-86.2.4.apk"
+    "https://ghproxy.net/https://github.com/lunlun-0503/StarwheelHunter-Leaderboard/releases/download/app-v86.2.5/xinglun-hunter-86.2.5.apk",
+    "https://gh-proxy.com/https://github.com/lunlun-0503/StarwheelHunter-Leaderboard/releases/download/app-v86.2.5/xinglun-hunter-86.2.5.apk",
+    "https://github.com/lunlun-0503/StarwheelHunter-Leaderboard/releases/download/app-v86.2.5/xinglun-hunter-86.2.5.apk",
+    "https://ghproxy.net/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.5/xinglun-hunter-86.2.5.apk",
+    "https://gh-proxy.com/https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.5/xinglun-hunter-86.2.5.apk",
+    "https://github.com/nanj3504-dotcom/StarwheelHunter-Leaderboard/releases/download/app-v86.2.5/xinglun-hunter-86.2.5.apk"
   ],
   "size": 24605198,
-  "sha256": "0256960e27c47702cbf960de9d1557a5960b7dc42811149b51efe5b791948056",
-  "notes": "v86.2.4 更新：\n【单人裂隙副本】Boss 血量下调、玩家血量提升，射速/伤害/技能前摇与施法间隔放缓，阶段回血、核心破坏回血降低，不再一分钟暴毙；修复核心全破后本体无法被攻击的死锁；每日首次挑战失败可领安慰残晶。\n【星轮联赛竞技场】统一职业/阵营徽章，新增招式名、暴击飘字、受击抖动、血条延迟扣减、2倍速/跳过与胜负结算动画；战斗数值同比例放大10倍，胜负、积分、场次不变。",
+  "sha256": "0fef1b7fecd2353c109e9462aa8f3f5fddc69f20802a8937265417f10006fc16",
+  "notes": "v86.2.5：数据服务迁移至新仓库（界面与玩法无改动）。安装后自动连新地址；迁移切换期间榜单读取可能短暂延迟。",
   "force": true,
-  "publishedAt": "2026-12-29T15:59:02+08:00",
-  "tag": "app-v86.2.4",
-  "asset": "xinglun-hunter-86.2.4.apk"
+  "publishedAt": "2026-12-29T19:55:15+08:00",
+  "tag": "app-v86.2.5",
+  "asset": "xinglun-hunter-86.2.5.apk"
 }
