@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "ver": "86.4.18",
- "verNum": 864018,
- "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.18/xinglun-hot-86.4.18.pkg",
+ "ver": "86.4.19",
+ "verNum": 864019,
+ "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.19/xinglun-hot-86.4.19.pkg",
  "urls": [
-  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.18/xinglun-hot-86.4.18.pkg",
-  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.18/xinglun-hot-86.4.18.pkg",
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.18/xinglun-hot-86.4.18.pkg"
+  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.19/xinglun-hot-86.4.19.pkg",
+  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.19/xinglun-hot-86.4.19.pkg",
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.19/xinglun-hot-86.4.19.pkg"
  ],
- "size": 26711273,
- "sha256": "a79370716f4fefe50783b9e3da17b4cc86d7cee4bbffa563886f0cb0dc275905",
- "notes": "v86.4.18 更换专属软件图标（星轮 + 猎手）· 游戏内容零改动",
+ "size": 26711648,
+ "sha256": "698f3025f7656f1da2afe0455db9cfb6f24d0cf23861d7cb5f3ba9e068208cae",
+ "notes": "v86.4.19 主城光圈整体抬高，下沿到人物腰部",
  "minShell": 86205,
- "publishedAt": "2026-12-30T05:55:00Z",
- "tag": "hot-v86.4.18",
- "asset": "xinglun-hot-86.4.18.pkg"
+ "publishedAt": "2026-12-30T06:00:00Z",
+ "tag": "hot-v86.4.19",
+ "asset": "xinglun-hot-86.4.19.pkg"
 }
