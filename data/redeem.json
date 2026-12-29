@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-29T21:21:42.051Z",
+  "updatedAt": "2026-12-29T21:24:25.068Z",
   "codes": {
     "XL6-P9ND-JZLA": {
       "title": "全服事故补偿",
@@ -1393,6 +1393,76 @@
       "maxUses": 1,
       "expiresAt": 0,
       "createdAt": 1798579300557
+    },
+    "XH-XCM5-7LEZ": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 1000,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798579463838
+    },
+    "XH-HR79-DT4R": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 1000,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798579463838
+    },
+    "XH-Y3PF-V4XL": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 1000,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798579463838
+    },
+    "XH-7QGU-8U73": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 1000,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798579463838
+    },
+    "XH-74NN-DSS8": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 1000,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798579463838
     }
   },
   "used": {
