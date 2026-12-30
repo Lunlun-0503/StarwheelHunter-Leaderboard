@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "ver": "86.4.24",
- "verNum": 864024,
- "url": "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.24.pkg",
+ "ver": "86.4.25",
+ "verNum": 864025,
+ "url": "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.25.pkg",
  "urls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.24.pkg",
-  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.24.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.24.pkg"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.25.pkg",
+  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.25.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.25.pkg"
  ],
- "size": 26730708,
- "sha256": "289392ae39063b58a9f64beafb0709eaaa3b9af028df54df2482d35b0d918ae9",
- "notes": "v86.4.24 强制更新闸门 · 手机流畅度提升（降采样/阴影封顶/锁60帧）· 升级不丢档",
+ "size": 26731079,
+ "sha256": "30cdeda5fb8b76ca22035bed0756fd555bd8cedec0804232b86f341c037fc346",
+ "notes": "v86.4.25 修深渊赌场黑屏 · 清晰度 2.5x · 切后台继续更新",
  "minShell": 86205,
- "publishedAt": "2026-12-30T03:40:00Z",
- "tag": "hot-v86.4.24",
- "asset": "xinglun-hot-86.4.24.pkg",
+ "publishedAt": "2026-12-30T04:40:00Z",
+ "tag": "hot-v86.4.25",
+ "asset": "xinglun-hot-86.4.25.pkg",
  "force": true
 }
