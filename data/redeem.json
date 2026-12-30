@@ -1,1 +1,1290 @@
-{"schema":1,"updatedAt":"2026-12-29T23:55:54Z","codes":{"XL6-4AFV-C2WS":{"title":"老玩家专属补偿","note":"UID 专属补偿","gold":50000,"chips":50000,"shards":5,"talis":3,"diamond":0,"stardust":0,"uids":[2],"maxUses":1,"expiresAt":0,"createdAt":1798078147816},"XL6-FVJH-ELRK":{"title":"老玩家专属补偿","note":"UID 专属补偿","gold":50000,"chips":50000,"shards":5,"talis":3,"diamond":0,"stardust":0,"uids":[3],"maxUses":1,"expiresAt":0,"createdAt":1798078147816},"XL6-DYQP-GX9H":{"title":"老玩家专属补偿","note":"UID 专属补偿","gold":50000,"chips":50000,"shards":5,"talis":3,"diamond":0,"stardust":0,"uids":[7],"maxUses":1,"expiresAt":0,"createdAt":1798078147816},"XL6-2SX8-8UC8":{"title":"老玩家专属补偿","note":"UID 专属补偿","gold":50000,"chips":50000,"shards":5,"talis":3,"diamond":0,"stardust":0,"uids":[14],"maxUses":1,"expiresAt":0,"createdAt":1798078147816},"XL6-YBT4-QM7U":{"title":"老玩家专属补偿","note":"UID 专属补偿","gold":50000,"chips":50000,"shards":5,"talis":3,"diamond":0,"stardust":0,"uids":[16],"maxUses":1,"expiresAt":0,"createdAt":1798078147816},"XL6-CYNN-KDPT":{"title":"老玩家专属补偿","note":"UID 专属补偿","gold":50000,"chips":50000,"shards":5,"talis":3,"diamond":0,"stardust":0,"uids":[427254980],"maxUses":1,"expiresAt":0,"createdAt":1798078147816},"XL6-E33V-DXH4":{"title":"UID 850410844 专项补偿","note":"吞金兽与RTP更新专项补偿 · 200,000 金币","gold":200000,"chips":0,"shards":0,"talis":0,"diamond":0,"stardust":0,"uids":[850410844],"maxUses":1,"expiresAt":0,"createdAt":1798111743065},"XL6-4VMN-F6MY":{"title":"全服唯一 · 20万金币","note":"全服仅 1 份，仅限第一位成功兑换的玩家；先到先得","gold":200000,"chips":0,"shards":0,"talis":0,"diamond":0,"stardust":0,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798128837413},"XL6-HZAY-AXYY":{"title":"UID 12 超时补偿 · 20万金币","note":"全服唯一码超时问题补偿，仅限 UID 12 领取","gold":200000,"chips":0,"shards":0,"talis":0,"diamond":0,"stardust":0,"uids":[12],"maxUses":1,"expiresAt":0,"createdAt":1798129426973},"XL6-NJW6-LJYC":{"title":"全服福利","note":"","gold":10000000000,"chips":10000000000,"shards":0,"talis":0,"diamond":0,"stardust":0,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798479566467},"XH-SAN4-NAL8":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798561982260},"XH-QWDC-VZGC":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798561978315},"XH-3HP3-U4NT":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798561975288},"XH-QTNF-G5UV":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":0,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798562129773},"XH-96VV-RDCP":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":0,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798562114973},"XH-EKGH-VA3P":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798568759540},"XH-7BJN-ZJZP":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-3ZTW-KJBH":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-V8B4-SWTP":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-QXGA-WJ7M":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-DRXU-486P":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-BR5H-BQ43":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-TZ4H-PPRQ":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-U7CE-SXF5":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-5FUE-Z6QY":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-EWXE-SF2X":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-THHL-NDKH":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-RFHD-8PVT":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-YAUW-QMM8":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-YRZ9-GX73":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-7XMY-9G44":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-97KM-TDGQ":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-9ZAB-ZKZW":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-KQC5-VRXW":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-XM6L-E9P3":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-G4FY-7QP5":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-K5RS-TV46":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-2PZ2-7MJB":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-KU9P-KBDS":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-9PDD-RDJ2":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-L8SC-CKSR":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-JG39-6YHR":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-K96S-D3AM":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-WF8V-CS2Q":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-LQHG-C2BD":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-4PLJ-PXWG":{"title":"全服福利：钻石200 · 星辉1万","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569151226},"XH-Y4TR-8Q7S":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569608588},"XH-TQKD-AT5Z":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569326408},"XH-59QT-KFFG":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798570000715},"XH-D7XG-AQQD":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798569317457},"XH-PCTJ-9LVJ":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798568517551},"XH-RALG-FJAR":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798568463113},"XH-TZPW-TRAF":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798568460820},"XH-C8H2-XBKA":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798568458316},"XH-JYNH-RUZL":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798567218114},"XH-EJ7H-49HW":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":2000,"stardust":30000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798572811260},"XH-2QYD-CJGJ":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":1000,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798579061430},"XH-MCPM-T2H8":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":1000,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798579061430},"XH-7SPC-TT2Q":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":1000,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798579061430},"XH-GH9B-6VEE":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":1000,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798579061430},"XH-V7BR-PJFB":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":1000,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798579061430},"XH-H7HQ-QAX6":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":200,"stardust":0,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798579300557},"XH-XCM5-7LEZ":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":1000,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798579463838},"XH-HR79-DT4R":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":1000,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798579463838},"XH-Y3PF-V4XL":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":1000,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798579463838},"XH-7QGU-8U73":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":1000,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798579463838},"XH-74NN-DSS8":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":1000,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798579463838},"XH-SVDS-JPVP":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":1000,"stardust":10000,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798580312320},"XH-L3TW-6STX":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":0,"talis":0,"diamond":233,"stardust":11111,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798580433251},"XL6-GRLM-NSPL":{"title":"全服福利","note":"","gold":0,"chips":0,"shards":3000,"talis":3000,"diamond":0,"stardust":0,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798529684794},"XL6-N35J-6CHK":{"title":"全服福利","note":"","gold":10000000000,"chips":10000000000,"shards":0,"talis":0,"diamond":0,"stardust":0,"uids":[],"maxUses":1,"expiresAt":0,"createdAt":1798479566467}},"used":{"XL6-4AFV-C2WS":{"accounts":[],"count":0},"XL6-FVJH-ELRK":{"accounts":[],"count":0},"XL6-DYQP-GX9H":{"accounts":[],"count":0},"XL6-2SX8-8UC8":{"accounts":[],"count":0},"XL6-YBT4-QM7U":{"accounts":[],"count":0},"XL6-CYNN-KDPT":{"accounts":[],"count":0},"XL6-E33V-DXH4":{"accounts":[],"count":0},"XL6-4VMN-F6MY":{"accounts":[],"count":0},"XL6-HZAY-AXYY":{"accounts":[],"count":0},"XL6-NJW6-LJYC":{"accounts":[],"count":0},"XH-SAN4-NAL8":{"accounts":[],"count":0},"XH-QWDC-VZGC":{"accounts":[],"count":0},"XH-3HP3-U4NT":{"accounts":[],"count":0},"XH-QTNF-G5UV":{"accounts":[],"count":0},"XH-96VV-RDCP":{"accounts":[],"count":0},"XH-EKGH-VA3P":{"accounts":["u:147457974"],"count":1},"XH-7BJN-ZJZP":{"accounts":[],"count":0},"XH-3ZTW-KJBH":{"accounts":[],"count":0},"XH-V8B4-SWTP":{"accounts":[],"count":0},"XH-QXGA-WJ7M":{"accounts":[],"count":0},"XH-DRXU-486P":{"accounts":[],"count":0},"XH-BR5H-BQ43":{"accounts":[],"count":0},"XH-TZ4H-PPRQ":{"accounts":[],"count":0},"XH-U7CE-SXF5":{"accounts":[],"count":0},"XH-5FUE-Z6QY":{"accounts":[],"count":0},"XH-EWXE-SF2X":{"accounts":[],"count":0},"XH-THHL-NDKH":{"accounts":[],"count":0},"XH-RFHD-8PVT":{"accounts":[],"count":0},"XH-YAUW-QMM8":{"accounts":[],"count":0},"XH-YRZ9-GX73":{"accounts":[],"count":0},"XH-7XMY-9G44":{"accounts":[],"count":0},"XH-97KM-TDGQ":{"accounts":[],"count":0},"XH-9ZAB-ZKZW":{"accounts":[],"count":0},"XH-KQC5-VRXW":{"accounts":[],"count":0},"XH-XM6L-E9P3":{"accounts":[],"count":0},"XH-G4FY-7QP5":{"accounts":[],"count":0},"XH-K5RS-TV46":{"accounts":[],"count":0},"XH-2PZ2-7MJB":{"accounts":[],"count":0},"XH-KU9P-KBDS":{"accounts":[],"count":0},"XH-9PDD-RDJ2":{"accounts":[],"count":0},"XH-L8SC-CKSR":{"accounts":[],"count":0},"XH-JG39-6YHR":{"accounts":[],"count":0},"XH-K96S-D3AM":{"accounts":[],"count":0},"XH-WF8V-CS2Q":{"accounts":[],"count":0},"XH-LQHG-C2BD":{"accounts":[],"count":0},"XH-4PLJ-PXWG":{"accounts":[],"count":0},"XH-Y4TR-8Q7S":{"accounts":["u:147457974"],"count":1},"XH-TQKD-AT5Z":{"accounts":["u:147457974"],"count":1},"XH-59QT-KFFG":{"accounts":[],"count":0},"XH-D7XG-AQQD":{"accounts":[],"count":0},"XH-PCTJ-9LVJ":{"accounts":[],"count":0},"XH-RALG-FJAR":{"accounts":[],"count":0},"XH-TZPW-TRAF":{"accounts":[],"count":0},"XH-C8H2-XBKA":{"accounts":[],"count":0},"XH-JYNH-RUZL":{"accounts":[],"count":0},"XH-EJ7H-49HW":{"accounts":["u:147457974"],"count":1},"XH-2QYD-CJGJ":{"accounts":[],"count":0},"XH-MCPM-T2H8":{"accounts":[],"count":0},"XH-7SPC-TT2Q":{"accounts":[],"count":0},"XH-GH9B-6VEE":{"accounts":[],"count":0},"XH-V7BR-PJFB":{"accounts":[],"count":0},"XH-H7HQ-QAX6":{"accounts":[],"count":0},"XH-XCM5-7LEZ":{"accounts":["u:147457974"],"count":1},"XH-HR79-DT4R":{"accounts":[],"count":0},"XH-Y3PF-V4XL":{"accounts":[],"count":0},"XH-7QGU-8U73":{"accounts":[],"count":0},"XH-74NN-DSS8":{"accounts":[],"count":0},"XH-SVDS-JPVP":{"accounts":[],"count":0},"XH-L3TW-6STX":{"accounts":["u:147457974"],"count":1},"XL6-GRLM-NSPL":{"accounts":["u:147457974"],"count":1},"XL6-N35J-6CHK":{"accounts":["u:12"],"count":1}}}
+{
+  "schema": 1,
+  "updatedAt": "2026-12-30T00:16:50.481Z",
+  "codes": {
+    "XL6-4AFV-C2WS": {
+      "title": "老玩家专属补偿",
+      "note": "UID 专属补偿",
+      "gold": 50000,
+      "chips": 50000,
+      "shards": 5,
+      "talis": 3,
+      "diamond": 0,
+      "stardust": 0,
+      "uids": [
+        2
+      ],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798078147816
+    },
+    "XL6-FVJH-ELRK": {
+      "title": "老玩家专属补偿",
+      "note": "UID 专属补偿",
+      "gold": 50000,
+      "chips": 50000,
+      "shards": 5,
+      "talis": 3,
+      "diamond": 0,
+      "stardust": 0,
+      "uids": [
+        3
+      ],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798078147816
+    },
+    "XL6-DYQP-GX9H": {
+      "title": "老玩家专属补偿",
+      "note": "UID 专属补偿",
+      "gold": 50000,
+      "chips": 50000,
+      "shards": 5,
+      "talis": 3,
+      "diamond": 0,
+      "stardust": 0,
+      "uids": [
+        7
+      ],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798078147816
+    },
+    "XL6-2SX8-8UC8": {
+      "title": "老玩家专属补偿",
+      "note": "UID 专属补偿",
+      "gold": 50000,
+      "chips": 50000,
+      "shards": 5,
+      "talis": 3,
+      "diamond": 0,
+      "stardust": 0,
+      "uids": [
+        14
+      ],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798078147816
+    },
+    "XL6-YBT4-QM7U": {
+      "title": "老玩家专属补偿",
+      "note": "UID 专属补偿",
+      "gold": 50000,
+      "chips": 50000,
+      "shards": 5,
+      "talis": 3,
+      "diamond": 0,
+      "stardust": 0,
+      "uids": [
+        16
+      ],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798078147816
+    },
+    "XL6-CYNN-KDPT": {
+      "title": "老玩家专属补偿",
+      "note": "UID 专属补偿",
+      "gold": 50000,
+      "chips": 50000,
+      "shards": 5,
+      "talis": 3,
+      "diamond": 0,
+      "stardust": 0,
+      "uids": [
+        427254980
+      ],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798078147816
+    },
+    "XL6-E33V-DXH4": {
+      "title": "UID 850410844 专项补偿",
+      "note": "吞金兽与RTP更新专项补偿 · 200,000 金币",
+      "gold": 200000,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 0,
+      "stardust": 0,
+      "uids": [
+        850410844
+      ],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798111743065
+    },
+    "XL6-4VMN-F6MY": {
+      "title": "全服唯一 · 20万金币",
+      "note": "全服仅 1 份，仅限第一位成功兑换的玩家；先到先得",
+      "gold": 200000,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 0,
+      "stardust": 0,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798128837413
+    },
+    "XL6-HZAY-AXYY": {
+      "title": "UID 12 超时补偿 · 20万金币",
+      "note": "全服唯一码超时问题补偿，仅限 UID 12 领取",
+      "gold": 200000,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 0,
+      "stardust": 0,
+      "uids": [
+        12
+      ],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798129426973
+    },
+    "XL6-NJW6-LJYC": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 10000000000,
+      "chips": 10000000000,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 0,
+      "stardust": 0,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798479566467
+    },
+    "XH-SAN4-NAL8": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798561982260
+    },
+    "XH-QWDC-VZGC": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798561978315
+    },
+    "XH-3HP3-U4NT": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798561975288
+    },
+    "XH-QTNF-G5UV": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 0,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798562129773
+    },
+    "XH-96VV-RDCP": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 0,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798562114973
+    },
+    "XH-7BJN-ZJZP": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-3ZTW-KJBH": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-V8B4-SWTP": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-QXGA-WJ7M": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-DRXU-486P": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-BR5H-BQ43": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-TZ4H-PPRQ": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-U7CE-SXF5": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-5FUE-Z6QY": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-EWXE-SF2X": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-THHL-NDKH": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-RFHD-8PVT": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-YAUW-QMM8": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-YRZ9-GX73": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-7XMY-9G44": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-97KM-TDGQ": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-9ZAB-ZKZW": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-KQC5-VRXW": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-XM6L-E9P3": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-G4FY-7QP5": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-K5RS-TV46": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-2PZ2-7MJB": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-KU9P-KBDS": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-9PDD-RDJ2": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-L8SC-CKSR": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-JG39-6YHR": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-K96S-D3AM": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-WF8V-CS2Q": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-LQHG-C2BD": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-4PLJ-PXWG": {
+      "title": "全服福利：钻石200 · 星辉1万",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569151226
+    },
+    "XH-59QT-KFFG": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798570000715
+    },
+    "XH-D7XG-AQQD": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569317457
+    },
+    "XH-PCTJ-9LVJ": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798568517551
+    },
+    "XH-RALG-FJAR": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798568463113
+    },
+    "XH-TZPW-TRAF": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798568460820
+    },
+    "XH-C8H2-XBKA": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798568458316
+    },
+    "XH-JYNH-RUZL": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798567218114
+    },
+    "XH-2QYD-CJGJ": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 1000,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798579061430
+    },
+    "XH-MCPM-T2H8": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 1000,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798579061430
+    },
+    "XH-7SPC-TT2Q": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 1000,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798579061430
+    },
+    "XH-GH9B-6VEE": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 1000,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798579061430
+    },
+    "XH-V7BR-PJFB": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 1000,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798579061430
+    },
+    "XH-H7HQ-QAX6": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 0,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798579300557
+    },
+    "XH-HR79-DT4R": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 1000,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798579463838
+    },
+    "XH-Y3PF-V4XL": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 1000,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798579463838
+    },
+    "XH-7QGU-8U73": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 1000,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798579463838
+    },
+    "XH-74NN-DSS8": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 1000,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798579463838
+    },
+    "XH-SVDS-JPVP": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 1000,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798580312320
+    },
+    "XH-L3TW-6STX": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 233,
+      "stardust": 11111,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798580433251
+    },
+    "XH-XCM5-7LEZ": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 1000,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798579463838
+    },
+    "XH-EJ7H-49HW": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 2000,
+      "stardust": 30000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798572811260
+    },
+    "XH-TQKD-AT5Z": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 200,
+      "stardust": 10000,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798569326408
+    },
+    "XL6-GRLM-NSPL": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 0,
+      "chips": 0,
+      "shards": 3000,
+      "talis": 3000,
+      "diamond": 0,
+      "stardust": 0,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798529684794
+    },
+    "XL6-N35J-6CHK": {
+      "title": "全服福利",
+      "note": "",
+      "gold": 10000000000,
+      "chips": 10000000000,
+      "shards": 0,
+      "talis": 0,
+      "diamond": 0,
+      "stardust": 0,
+      "uids": [],
+      "maxUses": 1,
+      "expiresAt": 0,
+      "createdAt": 1798479566467
+    }
+  },
+  "used": {
+    "XL6-4AFV-C2WS": {
+      "accounts": [],
+      "count": 0
+    },
+    "XL6-FVJH-ELRK": {
+      "accounts": [],
+      "count": 0
+    },
+    "XL6-DYQP-GX9H": {
+      "accounts": [],
+      "count": 0
+    },
+    "XL6-2SX8-8UC8": {
+      "accounts": [],
+      "count": 0
+    },
+    "XL6-YBT4-QM7U": {
+      "accounts": [],
+      "count": 0
+    },
+    "XL6-CYNN-KDPT": {
+      "accounts": [],
+      "count": 0
+    },
+    "XL6-E33V-DXH4": {
+      "accounts": [],
+      "count": 0
+    },
+    "XL6-4VMN-F6MY": {
+      "accounts": [],
+      "count": 0
+    },
+    "XL6-HZAY-AXYY": {
+      "accounts": [],
+      "count": 0
+    },
+    "XL6-NJW6-LJYC": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-SAN4-NAL8": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-QWDC-VZGC": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-3HP3-U4NT": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-QTNF-G5UV": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-96VV-RDCP": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-EKGH-VA3P": {
+      "accounts": [
+        "u:147457974"
+      ],
+      "count": 1
+    },
+    "XH-7BJN-ZJZP": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-3ZTW-KJBH": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-V8B4-SWTP": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-QXGA-WJ7M": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-DRXU-486P": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-BR5H-BQ43": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-TZ4H-PPRQ": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-U7CE-SXF5": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-5FUE-Z6QY": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-EWXE-SF2X": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-THHL-NDKH": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-RFHD-8PVT": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-YAUW-QMM8": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-YRZ9-GX73": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-7XMY-9G44": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-97KM-TDGQ": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-9ZAB-ZKZW": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-KQC5-VRXW": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-XM6L-E9P3": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-G4FY-7QP5": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-K5RS-TV46": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-2PZ2-7MJB": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-KU9P-KBDS": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-9PDD-RDJ2": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-L8SC-CKSR": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-JG39-6YHR": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-K96S-D3AM": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-WF8V-CS2Q": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-LQHG-C2BD": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-4PLJ-PXWG": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-Y4TR-8Q7S": {
+      "accounts": [
+        "u:147457974"
+      ],
+      "count": 1
+    },
+    "XH-TQKD-AT5Z": {
+      "accounts": [
+        "u:147457974"
+      ],
+      "count": 1
+    },
+    "XH-59QT-KFFG": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-D7XG-AQQD": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-PCTJ-9LVJ": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-RALG-FJAR": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-TZPW-TRAF": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-C8H2-XBKA": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-JYNH-RUZL": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-EJ7H-49HW": {
+      "accounts": [
+        "u:147457974"
+      ],
+      "count": 1
+    },
+    "XH-2QYD-CJGJ": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-MCPM-T2H8": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-7SPC-TT2Q": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-GH9B-6VEE": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-V7BR-PJFB": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-H7HQ-QAX6": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-XCM5-7LEZ": {
+      "accounts": [
+        "u:147457974"
+      ],
+      "count": 1
+    },
+    "XH-HR79-DT4R": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-Y3PF-V4XL": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-7QGU-8U73": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-74NN-DSS8": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-SVDS-JPVP": {
+      "accounts": [],
+      "count": 0
+    },
+    "XH-L3TW-6STX": {
+      "accounts": [
+        "u:147457974"
+      ],
+      "count": 1
+    },
+    "XL6-GRLM-NSPL": {
+      "accounts": [
+        "u:147457974"
+      ],
+      "count": 1
+    },
+    "XL6-N35J-6CHK": {
+      "accounts": [
+        "u:12"
+      ],
+      "count": 1
+    }
+  }
+}
