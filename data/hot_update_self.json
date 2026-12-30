@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "ver": "86.4.27",
- "verNum": 864027,
- "url": "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.27-self.pkg",
+ "ver": "86.4.28",
+ "verNum": 864028,
+ "url": "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.28-self.pkg",
  "urls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.27-self.pkg",
-  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.27-self.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.27-self.pkg"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.28-self.pkg",
+  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.28-self.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.28-self.pkg"
  ],
- "size": 26737774,
- "sha256": "5443a6a03038976d66d423a9a875b9f43673e6e7293533a06e982228fdb9bf9c",
- "notes": "v86.4.27 自签壳专用热更包（自签摘要加密）",
+ "size": 26740591,
+ "sha256": "74d3743dadf9d0ec6a63b38c9dd9cd81e0c460009700346c9a92f26bfd1b3f73",
+ "notes": "v86.4.28 自签线路：大厅去翅膀 · 深渊人物走路动作",
  "minShell": 86205,
- "publishedAt": "2026-12-30T05:20:00Z",
- "tag": "hot-v86.4.27",
- "asset": "xinglun-hot-86.4.27-self.pkg",
+ "publishedAt": "2026-12-30T05:35:00Z",
+ "tag": "hot-v86.4.28",
+ "asset": "xinglun-hot-86.4.28-self.pkg",
  "force": true
 }

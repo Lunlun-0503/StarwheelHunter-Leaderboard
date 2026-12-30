@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "ver": "86.4.27",
- "verNum": 864027,
- "url": "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.27.pkg",
+ "ver": "86.4.28",
+ "verNum": 864028,
+ "url": "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.28.pkg",
  "urls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.27.pkg",
-  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.27.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.27.pkg"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.28.pkg",
+  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.28.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.28.pkg"
  ],
- "size": 26737754,
- "sha256": "8b4803aabde35e6e43a83921df0a27b81b3ef74bb1390709ef2f45d3611b7779",
- "notes": "v86.4.27 玩法人物换成大厅同款小人 · 走路带腿脚摆动与尘土",
+ "size": 26740571,
+ "sha256": "d17a58e4afe49ccaa3ebdf7ec44e7b3e215a075710c9b126ded8b39498851854",
+ "notes": "v86.4.28 大厅去掉金色翅膀 · 深渊里人物也有走路动作",
  "minShell": 86205,
- "publishedAt": "2026-12-30T05:20:00Z",
- "tag": "hot-v86.4.27",
- "asset": "xinglun-hot-86.4.27.pkg",
+ "publishedAt": "2026-12-30T05:35:00Z",
+ "tag": "hot-v86.4.28",
+ "asset": "xinglun-hot-86.4.28.pkg",
  "force": true
 }
