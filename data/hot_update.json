@@ -1,20 +1,19 @@
 {
  "schema": 1,
- "ver": "86.4.23",
- "verNum": 864023,
- "url": "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.23/xinglun-hot-86.4.23.pkg",
+ "ver": "86.4.24",
+ "verNum": 864024,
+ "url": "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.24.pkg",
  "urls": [
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.23/xinglun-hot-86.4.23.pkg",
-  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.23/xinglun-hot-86.4.23.pkg",
-  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.23/xinglun-hot-86.4.23.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.23.pkg"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.24.pkg",
+  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.24.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.24.pkg"
  ],
- "size": 26726734,
- "sha256": "11b943115f9d237c99ed10d3a53e469bf5a27764525c1437eb78f7a81326329f",
- "notes": "v86.4.22 版本闸门：旧版本进游戏强制更新 · 光圈下沿到大腿 · 金币榜",
+ "size": 26730572,
+ "sha256": "935ed2d35b7513201f1ed50265e11894206896fe3b2e0e2c61209b7ec9df8827",
+ "notes": "v86.4.24 强制更新闸门 · 手机流畅度提升（降采样/阴影封顶/锁60帧）· 升级不丢档",
  "minShell": 86205,
- "publishedAt": "2026-12-30T02:12:58Z",
- "tag": "hot-v86.4.22",
- "asset": "xinglun-hot-86.4.22.pkg",
+ "publishedAt": "2026-12-30T03:40:00Z",
+ "tag": "hot-v86.4.24",
+ "asset": "xinglun-hot-86.4.24.pkg",
  "force": true
 }

@@ -1,34 +1,35 @@
 {
-  "schema": 1,
-  "seq": 1798599676496,
-  "updatedAt": "2026-12-30T03:01:16.496Z",
-  "maintenance": {
-    "on": false,
-    "onlyOld": false,
-    "text": "服务器维护更新中，请稍后再回来。",
-    "since": 0
+ "schema": 1,
+ "seq": 1798599676497,
+ "updatedAt": "2026-12-30T03:01:16.496Z",
+ "maintenance": {
+  "on": true,
+  "onlyOld": false,
+  "text": "新版本 v86.4.24 已上线：本次提升流畅度并统一更新线路。点下方「⬇ 下载最新版」装上新包即可继续游戏，存档原样保留。",
+  "since": 1798000000000,
+  "exemptFrom": 864024
+ },
+ "notice": {
+  "id": "",
+  "text": "",
+  "until": 0
+ },
+ "acts": {
+  "bs": {
+   "on": false,
+   "mult": 100,
+   "startAt": 0,
+   "endAt": 0
   },
-  "notice": {
-    "id": "",
-    "text": "",
-    "until": 0
-  },
-  "acts": {
-    "bs": {
-      "on": false,
-      "mult": 100,
-      "startAt": 0,
-      "endAt": 0
-    },
-    "coin": {
-      "on": false,
-      "mul": 2,
-      "startAt": 0,
-      "endAt": 0
-    }
-  },
-  "redeem": {
-    "at": 1798599586680,
-    "n": 69
+  "coin": {
+   "on": false,
+   "mul": 2,
+   "startAt": 0,
+   "endAt": 0
   }
+ },
+ "redeem": {
+  "at": 1798599586680,
+  "n": 69
+ }
 }
