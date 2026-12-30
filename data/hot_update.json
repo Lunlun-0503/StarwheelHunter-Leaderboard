@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "ver": "86.4.25",
- "verNum": 864025,
- "url": "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.25.pkg",
+ "ver": "86.4.26",
+ "verNum": 864026,
+ "url": "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.26.pkg",
  "urls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.25.pkg",
-  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.25.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.25.pkg"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.26.pkg",
+  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.26.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.26.pkg"
  ],
- "size": 26731079,
- "sha256": "30cdeda5fb8b76ca22035bed0756fd555bd8cedec0804232b86f341c037fc346",
- "notes": "v86.4.25 修深渊赌场黑屏 · 清晰度 2.5x · 切后台继续更新",
+ "size": 26735823,
+ "sha256": "8f0de49573579323faaa0ae5e7ba53ade685a67074965176dd7627f03ca266ec",
+ "notes": "v86.4.26 深渊黑屏加固 · 原生像素清晰度 · 切后台更新必续跑",
  "minShell": 86205,
- "publishedAt": "2026-12-30T04:40:00Z",
- "tag": "hot-v86.4.25",
- "asset": "xinglun-hot-86.4.25.pkg",
+ "publishedAt": "2026-12-30T04:55:00Z",
+ "tag": "hot-v86.4.26",
+ "asset": "xinglun-hot-86.4.26.pkg",
  "force": true
 }
