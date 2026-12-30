@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "ver": "86.4.20",
- "verNum": 864020,
- "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.20/xinglun-hot-86.4.20.pkg",
+ "ver": "86.4.21",
+ "verNum": 864021,
+ "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.21/xinglun-hot-86.4.21.pkg",
  "urls": [
-  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.20/xinglun-hot-86.4.20.pkg",
-  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.20/xinglun-hot-86.4.20.pkg",
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.20/xinglun-hot-86.4.20.pkg"
+  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.21/xinglun-hot-86.4.21.pkg",
+  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.21/xinglun-hot-86.4.21.pkg",
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.21/xinglun-hot-86.4.21.pkg"
  ],
- "size": 26712979,
- "sha256": "9c58780c4cabc79ecc755677676059239cc28ba672d17ed70addb488016af528",
- "notes": "v86.4.20 光圈下移到大腿 · 排行榜改身价榜（金币+筹码）",
+ "size": 26712193,
+ "sha256": "a934c1ae8455831dfcc7891d8535e91907d207a2247b6f91c2413a527f0a502d",
+ "notes": "v86.4.21 修复更新后进不去（回滚排行榜改动）· 光圈下沿落到大腿",
  "minShell": 86205,
- "publishedAt": "2026-12-30T06:07:00Z",
- "tag": "hot-v86.4.20",
- "asset": "xinglun-hot-86.4.20.pkg"
+ "publishedAt": "2026-12-30T09:05:00Z",
+ "tag": "hot-v86.4.21",
+ "asset": "xinglun-hot-86.4.21.pkg"
 }
