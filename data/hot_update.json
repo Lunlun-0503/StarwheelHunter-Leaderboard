@@ -6,13 +6,14 @@
  "urls": [
   "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.21/xinglun-hot-86.4.21.pkg",
   "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.21/xinglun-hot-86.4.21.pkg",
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.21/xinglun-hot-86.4.21.pkg"
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.21/xinglun-hot-86.4.21.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.21.pkg"
  ],
  "size": 26712193,
  "sha256": "a934c1ae8455831dfcc7891d8535e91907d207a2247b6f91c2413a527f0a502d",
  "notes": "v86.4.21 修复更新后进不去（回滚排行榜改动）· 光圈下沿落到大腿",
  "minShell": 86205,
- "publishedAt": "2026-12-30T00:33:34Z",
+ "publishedAt": "2026-12-30T00:37:16Z",
  "tag": "hot-v86.4.21",
  "asset": "xinglun-hot-86.4.21.pkg"
 }
