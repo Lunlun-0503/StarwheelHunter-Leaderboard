@@ -8,8 +8,8 @@
   "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.24.pkg",
   "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.24.pkg"
  ],
- "size": 26730572,
- "sha256": "935ed2d35b7513201f1ed50265e11894206896fe3b2e0e2c61209b7ec9df8827",
+ "size": 26730708,
+ "sha256": "289392ae39063b58a9f64beafb0709eaaa3b9af028df54df2482d35b0d918ae9",
  "notes": "v86.4.24 强制更新闸门 · 手机流畅度提升（降采样/阴影封顶/锁60帧）· 升级不丢档",
  "minShell": 86205,
  "publishedAt": "2026-12-30T03:40:00Z",
