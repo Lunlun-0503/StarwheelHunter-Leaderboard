@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "seq": 1798599676190,
-  "updatedAt": "2026-12-30T03:01:16.190Z",
+  "seq": 1798599676496,
+  "updatedAt": "2026-12-30T03:01:16.496Z",
   "maintenance": {
     "on": false,
     "onlyOld": false,
@@ -15,9 +15,9 @@
   },
   "acts": {
     "bs": {
-      "on": true,
+      "on": false,
       "mult": 100,
-      "startAt": 1798599676180,
+      "startAt": 0,
       "endAt": 0
     },
     "coin": {
