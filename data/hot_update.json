@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "ver": "86.4.34",
- "verNum": 864034,
- "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.34.pkg",
+ "ver": "86.4.35",
+ "verNum": 864035,
+ "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.35.pkg",
  "urls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.34.pkg",
-  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.34.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.34.pkg"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.35.pkg",
+  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.35.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.35.pkg"
  ],
- "size": 26752560,
- "sha256": "629a9792fc30024d87b25e74f07ac1f5628ef27da38855bacbc3d50ff1cc0f57",
- "notes": "v86.4.34 主城光环缩小10%·转速+20% · 内置实时更新检测器 · 去掉顶部下载横幅",
+ "size": 26754493,
+ "sha256": "cac77080c34c8fdaf933c838aae8d72cb1c9a426f945f9df99e41e285dfa6c54",
+ "notes": "v86.4.35 三处场景不再弹「新版本下载中」进度气泡 · 检测器实时拦截外壳残留旧任务",
  "minShell": 86205,
- "publishedAt": "2026-12-30T11:44:40Z",
- "tag": "hot-v86.4.34",
- "asset": "xinglun-hot-86.4.34.pkg",
+ "publishedAt": "2026-12-30T12:01:08Z",
+ "tag": "hot-v86.4.35",
+ "asset": "xinglun-hot-86.4.35.pkg",
  "force": false
 }

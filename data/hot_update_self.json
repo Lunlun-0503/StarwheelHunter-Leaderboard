@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "ver": "86.4.34",
- "verNum": 864034,
- "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.34-self.pkg",
+ "ver": "86.4.35",
+ "verNum": 864035,
+ "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.35-self.pkg",
  "urls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.34-self.pkg",
-  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.34-self.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.34-self.pkg"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.35-self.pkg",
+  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.35-self.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.35-self.pkg"
  ],
- "size": 26752560,
- "sha256": "d4be307906943a6ec7f00748582f136488b831a4ef94bd62f51ee54e05c1806d",
- "notes": "v86.4.34 自签线路：光环调整 · 实时更新检测器 · 去掉顶部横幅",
+ "size": 26754493,
+ "sha256": "830f90c4f72a755d729e07ec4bc561ca71226a60360b92ee6d1e0d79bd787954",
+ "notes": "v86.4.35 自签线路：隐藏下载中进度气泡 · 检测器实时拦截残留旧任务",
  "minShell": 86205,
- "publishedAt": "2026-12-30T11:44:40Z",
- "tag": "hot-v86.4.34",
- "asset": "xinglun-hot-86.4.34-self.pkg",
+ "publishedAt": "2026-12-30T12:01:08Z",
+ "tag": "hot-v86.4.35",
+ "asset": "xinglun-hot-86.4.35-self.pkg",
  "force": false
 }
