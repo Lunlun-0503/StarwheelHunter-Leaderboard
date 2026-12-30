@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "ver": "86.4.32",
- "verNum": 864032,
- "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.32.pkg",
+ "ver": "86.4.33",
+ "verNum": 864033,
+ "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.33.pkg",
  "urls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.32.pkg",
-  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.32.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.32.pkg"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.33.pkg",
+  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.33.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.33.pkg"
  ],
- "size": 26747466,
- "sha256": "5fd7c62b2011e8e6f60f465a289571bfc6ea7e782440e55902fc4306984d4926",
- "notes": "v86.4.32 去掉人物身上的气泡罩 · 走动拖尾更长更宽更亮 · 修复已最新版仍显示下载 0B 的问题",
+ "size": 26746635,
+ "sha256": "d98b534e3df6c878c634c760f9292a5c3228bacc9d350966d2ad8acecc4c81dd",
+ "notes": "v86.4.33 走动光效还原成 v86.4.29 的自然观感 · 彻底压掉「已最新却显示下载 0%」",
  "minShell": 86205,
- "publishedAt": "2026-12-30T11:06:15Z",
- "tag": "hot-v86.4.32",
- "asset": "xinglun-hot-86.4.32.pkg",
+ "publishedAt": "2026-12-30T11:19:07Z",
+ "tag": "hot-v86.4.33",
+ "asset": "xinglun-hot-86.4.33.pkg",
  "force": false
 }
