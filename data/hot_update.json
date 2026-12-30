@@ -12,7 +12,7 @@
  "sha256": "a934c1ae8455831dfcc7891d8535e91907d207a2247b6f91c2413a527f0a502d",
  "notes": "v86.4.21 修复更新后进不去（回滚排行榜改动）· 光圈下沿落到大腿",
  "minShell": 86205,
- "publishedAt": "2026-12-30T09:05:00Z",
+ "publishedAt": "2026-12-30T00:33:34Z",
  "tag": "hot-v86.4.21",
  "asset": "xinglun-hot-86.4.21.pkg"
 }
