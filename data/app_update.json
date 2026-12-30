@@ -2,18 +2,17 @@
  "schema": 1,
  "versionCode": 86205,
  "versionName": "86.2.5",
- "apkUrl": "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/apk/xinglun-86422.apk",
+ "apkUrl": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/app-v86.2.5/xinglun-hunter-86.2.5.apk",
  "urls": [
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/apk/xinglun-86422.apk",
-  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/app-v86.4.22/xinglun-hunter-86.4.22.apk",
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/app-v86.4.22/xinglun-hunter-86.4.22.apk",
-  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/app-v86.4.22/xinglun-hunter-86.4.22.apk"
+  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/app-v86.2.5/xinglun-hunter-86.2.5.apk",
+  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/app-v86.2.5/xinglun-hunter-86.2.5.apk",
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/app-v86.2.5/xinglun-hunter-86.2.5.apk"
  ],
- "size": 27185678,
- "sha256": "960e87011f331f316253103528e7b480147952be7f5e48b56206cfa6176b0df5",
- "notes": "v86.4.22 修复包：已修好“点开就强退”（旧自签包 dex 校验和不合法）。装这个包可直接进入游戏，无需再等热更；旧的自签包可覆盖安装，不用卸载、存档不清空。",
+ "size": 24605198,
+ "sha256": "0fef1b7fecd2353c109e9462aa8f3f5fddc69f20802a8937265417f10006fc16",
+ "notes": "官方原签名客户端 v86.2.5：装好后首次启动会自动热更到最新内容（当前 v86.4.22），存档正常。已是本包或自签修复包的玩家无需再装。",
  "force": false,
- "publishedAt": "2026-12-30T09:54:30+08:00",
- "tag": "app-v86.4.22",
- "asset": "xinglun-hunter-86.4.22.apk"
+ "publishedAt": "2026-12-30T10:00:49+08:00",
+ "tag": "app-v86.2.5",
+ "asset": "xinglun-hunter-86.2.5.apk"
 }
