@@ -1,19 +1,20 @@
 {
- "schema": 1,
- "ver": "86.4.29",
- "verNum": 864029,
- "url": "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.29.pkg",
- "urls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.29.pkg",
-  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.29.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.29.pkg"
- ],
- "size": 26741325,
- "sha256": "66bbb1d1efb84e5cc6c3fa84ff7c89225be2a7a2813da49332ec41e2e87805d6",
- "notes": "v86.4.29 只去掉主城区翅膀 · 深渊赌场恢复原样",
- "minShell": 86205,
- "publishedAt": "2026-12-30T05:55:00Z",
- "tag": "hot-v86.4.29",
- "asset": "xinglun-hot-86.4.29.pkg",
- "force": true
+  "schema": 1,
+  "ver": "86.4.31",
+  "verNum": 864031,
+  "url": "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31.pkg",
+  "urls": [
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31.pkg",
+    "shturl.cc/M8I5oxsy0Cm3UnXBAHzYbukGM3nTuq8ErzzBOxcqg9bGLJZB1SJEhRQaaKjQPZHNzs0mQX4oydxjPDEesN7w57PwDgG9fkKkkQhSUAKz0YHqjoh4V7ti3E0eZ",
+    "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31.pkg"
+  ],
+  "size": 0,
+  "sha256": "",
+  "notes": "v86.4.31 优化热更推送，提升后台静默下载稳定性，修复公告同步延迟问题，保障兑换码服务稳定可用",
+  "minShell": 86205,
+  "publishedAt": "2026-12-30T05:55:00Z",
+  "tag": "hot-v86.4.31",
+  "asset": "xinglun-hot-86.4.31.pkg",
+  "force": false
 }
+
