@@ -10,11 +10,11 @@
   "https://lunlun-0503.github.io/StarwheelHunter-Leaderboard/data/pkg/xinglun-hot-86.4.22.pkg",
   "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.22.pkg"
  ],
- "size": 26714128,
- "sha256": "d70279f76ac3e9cbb563087748fd04b550d538cc107a9ca8c98996ab4c22d96a",
+ "size": 26714321,
+ "sha256": "880bbd215bb54ab81702bfc56712842b4ded75378f3a3fd7be008a33f71cda72",
  "notes": "v86.4.22 版本闸门：旧版本进游戏强制更新 · 光圈下沿到大腿 · 金币榜",
  "minShell": 86205,
- "publishedAt": "2026-12-30T01:10:34Z",
+ "publishedAt": "2026-12-30T01:12:10Z",
  "tag": "hot-v86.4.22",
  "asset": "xinglun-hot-86.4.22.pkg"
 }
