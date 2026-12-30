@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "ver": "86.4.33",
- "verNum": 864033,
- "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.33.pkg",
+ "ver": "86.4.34",
+ "verNum": 864034,
+ "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.34.pkg",
  "urls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.33.pkg",
-  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.33.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.33.pkg"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.34.pkg",
+  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.34.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.34.pkg"
  ],
- "size": 26746635,
- "sha256": "d98b534e3df6c878c634c760f9292a5c3228bacc9d350966d2ad8acecc4c81dd",
- "notes": "v86.4.33 走动光效还原成 v86.4.29 的自然观感 · 彻底压掉「已最新却显示下载 0%」",
+ "size": 26752560,
+ "sha256": "629a9792fc30024d87b25e74f07ac1f5628ef27da38855bacbc3d50ff1cc0f57",
+ "notes": "v86.4.34 主城光环缩小10%·转速+20% · 内置实时更新检测器 · 去掉顶部下载横幅",
  "minShell": 86205,
- "publishedAt": "2026-12-30T11:19:07Z",
- "tag": "hot-v86.4.33",
- "asset": "xinglun-hot-86.4.33.pkg",
+ "publishedAt": "2026-12-30T11:44:40Z",
+ "tag": "hot-v86.4.34",
+ "asset": "xinglun-hot-86.4.34.pkg",
  "force": false
 }
