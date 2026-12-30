@@ -1,35 +1,34 @@
 {
- "schema": 1,
- "seq": 1798610200000,
- "updatedAt": "2026-12-30T05:55:00Z",
- "maintenance": {
-  "on": true,
-  "onlyOld": false,
-  "text": "v86.4.29 正在后台自动更新，本局可继续玩；下好后重进游戏就是新版，存档原样保留。",
-  "since": 1798610200000,
-  "exemptFrom": 864022
- },
- "notice": {
-  "id": "",
-  "text": "",
-  "until": 0
- },
- "acts": {
-  "bs": {
-   "on": false,
-   "mult": 100,
-   "startAt": 0,
-   "endAt": 0
+  "schema": 1,
+  "seq": 1798619752916,
+  "updatedAt": "2026-12-30T08:35:52.916Z",
+  "maintenance": {
+    "on": true,
+    "onlyOld": true,
+    "text": "v86.4.28 正在后台自动更新，本局可继续玩；下好后重进游戏就是新版，存档原样保留。",
+    "since": 1798609000000
   },
-  "coin": {
-   "on": false,
-   "mul": 2,
-   "startAt": 0,
-   "endAt": 0
+  "notice": {
+    "id": "",
+    "text": "",
+    "until": 0
+  },
+  "acts": {
+    "bs": {
+      "on": true,
+      "mult": 100,
+      "startAt": 1798599677146,
+      "endAt": 0
+    },
+    "coin": {
+      "on": false,
+      "mul": 2,
+      "startAt": 0,
+      "endAt": 0
+    }
+  },
+  "redeem": {
+    "at": 1798619742478,
+    "n": 102
   }
- },
- "redeem": {
-  "at": 1798599586680,
-  "n": 69
- }
 }
