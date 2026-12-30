@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "ver": "86.4.21",
- "verNum": 864021,
- "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.21/xinglun-hot-86.4.21.pkg",
+ "ver": "86.4.22",
+ "verNum": 864022,
+ "url": "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.22/xinglun-hot-86.4.22.pkg",
  "urls": [
-  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.21/xinglun-hot-86.4.21.pkg",
-  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.21/xinglun-hot-86.4.21.pkg",
-  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.21/xinglun-hot-86.4.21.pkg",
-  "https://lunlun-0503.github.io/StarwheelHunter-Leaderboard/data/pkg/xinglun-hot-86.4.21.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.21.pkg"
+  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.22/xinglun-hot-86.4.22.pkg",
+  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.22/xinglun-hot-86.4.22.pkg",
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/hot-v86.4.22/xinglun-hot-86.4.22.pkg",
+  "https://lunlun-0503.github.io/StarwheelHunter-Leaderboard/data/pkg/xinglun-hot-86.4.22.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.22.pkg"
  ],
- "size": 26712193,
- "sha256": "a934c1ae8455831dfcc7891d8535e91907d207a2247b6f91c2413a527f0a502d",
- "notes": "v86.4.21 修复更新后进不去（回滚排行榜改动）· 光圈下沿落到大腿",
+ "size": 26714127,
+ "sha256": "0ca155c48551e45f96d61598505d8ca64c9d42e66dea296359d124a19a785178",
+ "notes": "v86.4.22 版本闸门：旧版本进游戏强制更新 · 光圈下沿到大腿 · 金币榜",
  "minShell": 86205,
- "publishedAt": "2026-12-30T00:53:57Z",
- "tag": "hot-v86.4.21",
- "asset": "xinglun-hot-86.4.21.pkg"
+ "publishedAt": "2026-12-30T01:09:03Z",
+ "tag": "hot-v86.4.22",
+ "asset": "xinglun-hot-86.4.22.pkg"
 }
