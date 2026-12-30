@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "ver": "86.4.31",
- "verNum": 864031,
- "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31-self.pkg",
+ "ver": "86.4.32",
+ "verNum": 864032,
+ "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.32-self.pkg",
  "urls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31-self.pkg",
-  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31-self.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31-self.pkg"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.32-self.pkg",
+  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.32-self.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.32-self.pkg"
  ],
- "size": 26745302,
- "sha256": "8bb12606c93ab94bc00f4bc660e7351dbf72d160d9623d20650f4f5d5d57f1b4",
- "notes": "v86.4.31 自签线路：大厅走动拖尾流光放大 · 光环加大",
+ "size": 26747466,
+ "sha256": "42041f56ad8c98a1c4709d1ca60d63912dedd65f5445e41b8d2962181fe82f8c",
+ "notes": "v86.4.32 自签线路：去掉气泡罩 · 走动拖尾更明显 · 修复下载卡 0B",
  "minShell": 86205,
- "publishedAt": "2026-12-30T11:20:00Z",
- "tag": "hot-v86.4.31",
- "asset": "xinglun-hot-86.4.31-self.pkg",
+ "publishedAt": "2026-12-30T11:06:15Z",
+ "tag": "hot-v86.4.32",
+ "asset": "xinglun-hot-86.4.32-self.pkg",
  "force": false
 }

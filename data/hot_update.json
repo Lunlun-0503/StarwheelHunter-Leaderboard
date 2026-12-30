@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "ver": "86.4.31",
- "verNum": 864031,
- "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31.pkg",
+ "ver": "86.4.32",
+ "verNum": 864032,
+ "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.32.pkg",
  "urls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31.pkg",
-  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31.pkg"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.32.pkg",
+  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.32.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.32.pkg"
  ],
- "size": 26745282,
- "sha256": "e0ecb8d1f596194d88cd9331217679e6a788cf76d3d9e30d77dd6f572f2ba3d6",
- "notes": "v86.4.31 大厅走动拖尾流光放大 · 三层光环加大 22% · 身后拖尾光斑（主城与赌场都生效）",
+ "size": 26747466,
+ "sha256": "5fd7c62b2011e8e6f60f465a289571bfc6ea7e782440e55902fc4306984d4926",
+ "notes": "v86.4.32 去掉人物身上的气泡罩 · 走动拖尾更长更宽更亮 · 修复已最新版仍显示下载 0B 的问题",
  "minShell": 86205,
- "publishedAt": "2026-12-30T11:20:00Z",
- "tag": "hot-v86.4.31",
- "asset": "xinglun-hot-86.4.31.pkg",
+ "publishedAt": "2026-12-30T11:06:15Z",
+ "tag": "hot-v86.4.32",
+ "asset": "xinglun-hot-86.4.32.pkg",
  "force": false
 }
