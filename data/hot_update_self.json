@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "ver": "86.4.26",
- "verNum": 864026,
- "url": "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.26-self.pkg",
+ "ver": "86.4.27",
+ "verNum": 864027,
+ "url": "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.27-self.pkg",
  "urls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.26-self.pkg",
-  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.26-self.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.26-self.pkg"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.27-self.pkg",
+  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.27-self.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.27-self.pkg"
  ],
- "size": 26735843,
- "sha256": "00e624e48c83b09ee2823859853b433329ff0cef10b159d59d3bbcf100643ca6",
- "notes": "v86.4.26 自签壳专用热更包（自签摘要加密，官方壳玩家请用 hot_update.json）",
+ "size": 26737774,
+ "sha256": "5443a6a03038976d66d423a9a875b9f43673e6e7293533a06e982228fdb9bf9c",
+ "notes": "v86.4.27 自签壳专用热更包（自签摘要加密）",
  "minShell": 86205,
- "publishedAt": "2026-12-30T05:02:00Z",
- "tag": "hot-v86.4.26",
- "asset": "xinglun-hot-86.4.26-self.pkg",
+ "publishedAt": "2026-12-30T05:20:00Z",
+ "tag": "hot-v86.4.27",
+ "asset": "xinglun-hot-86.4.27-self.pkg",
  "force": true
 }

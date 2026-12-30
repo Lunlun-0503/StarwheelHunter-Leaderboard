@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "ver": "86.4.26",
- "verNum": 864026,
- "url": "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.26.pkg",
+ "ver": "86.4.27",
+ "verNum": 864027,
+ "url": "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.27.pkg",
  "urls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.26.pkg",
-  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.26.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.26.pkg"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.27.pkg",
+  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.27.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.27.pkg"
  ],
- "size": 26735823,
- "sha256": "8f0de49573579323faaa0ae5e7ba53ade685a67074965176dd7627f03ca266ec",
- "notes": "v86.4.26 深渊黑屏加固 · 原生像素清晰度 · 切后台更新必续跑",
+ "size": 26737754,
+ "sha256": "8b4803aabde35e6e43a83921df0a27b81b3ef74bb1390709ef2f45d3611b7779",
+ "notes": "v86.4.27 玩法人物换成大厅同款小人 · 走路带腿脚摆动与尘土",
  "minShell": 86205,
- "publishedAt": "2026-12-30T04:55:00Z",
- "tag": "hot-v86.4.26",
- "asset": "xinglun-hot-86.4.26.pkg",
+ "publishedAt": "2026-12-30T05:20:00Z",
+ "tag": "hot-v86.4.27",
+ "asset": "xinglun-hot-86.4.27.pkg",
  "force": true
 }
