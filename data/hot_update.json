@@ -1,20 +1,19 @@
 {
-  "schema": 1,
-  "ver": "86.4.31",
-  "verNum": 864031,
-  "url": "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31.pkg",
-  "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31.pkg",
-    "shturl.cc/M8I5oxsy0Cm3UnXBAHzYbukGM3nTuq8ErzzBOxcqg9bGLJZB1SJEhRQaaKjQPZHNzs0mQX4oydxjPDEesN7w57PwDgG9fkKkkQhSUAKz0YHqjoh4V7ti3E0eZ",
-    "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31.pkg"
-  ],
-  "size": 0,
-  "sha256": "",
-  "notes": "v86.4.31 优化热更推送，提升后台静默下载稳定性，修复公告同步延迟问题，保障兑换码服务稳定可用",
-  "minShell": 86205,
-  "publishedAt": "2026-12-30T05:55:00Z",
-  "tag": "hot-v86.4.31",
-  "asset": "xinglun-hot-86.4.31.pkg",
-  "force": false
+ "schema": 1,
+ "ver": "86.4.31",
+ "verNum": 864031,
+ "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31.pkg",
+ "urls": [
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31.pkg",
+  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31.pkg"
+ ],
+ "size": 26745044,
+ "sha256": "507a373bbcc56fcee28a852a2a1183d3a3beef11df54ee56a83d7e36f9c91f68",
+ "notes": "v86.4.31 大厅走动拖尾流光放大 · 三层光环加大 22% · 身后拖尾光斑 · 修复离线互相打架的旧清单",
+ "minShell": 86205,
+ "publishedAt": "2026-12-30T11:05:00Z",
+ "tag": "hot-v86.4.31",
+ "asset": "xinglun-hot-86.4.31.pkg",
+ "force": false
 }
-

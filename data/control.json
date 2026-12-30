@@ -1,30 +1,30 @@
 {
-  "schema": 1,
-  "seq": 1798623365540,
-  "updatedAt": "2026-12-30T09:52:00.000Z",
-  "maintenance": {
-    "on": false,
-    "onlyOld": true,
-    "text": "维护中",
-    "since": 0
+ "schema": 1,
+ "seq": 1798628219426,
+ "updatedAt": "2026-12-30T11:05:00.000Z",
+ "maintenance": {
+  "on": false,
+  "onlyOld": true,
+  "text": "维护中",
+  "since": 0
+ },
+ "notice": {
+  "id": "v864031",
+  "text": "【本次更新 v86.4.31】主城与深渊大厅：人物走动拖尾流光放大一圈，三层光环加大 22%，身后拖出一串渐隐光斑；站住就自然消散。",
+  "until": 0
+ },
+ "acts": {
+  "bs": {
+   "on": true,
+   "mult": 100,
+   "startAt": 1798599677146,
+   "endAt": 0
   },
-  "notice": {
-    "id": "v864031",
-    "text": "【本次更新 v86.4.31】优化热更推送，提升后台静默下载稳定性，修复公告同步延迟问题，兑换服务稳定运行。",
-    "until": 0
-  },
-  "acts": {
-    "bs": {
-      "on": true,
-      "mult": 100,
-      "startAt": 1798599677146,
-      "endAt": 0
-    },
-    "coin": {
-      "on": false,
-      "mul": 2,
-      "startAt": 0,
-      "endAt": 0
-    }
+  "coin": {
+   "on": false,
+   "mul": 2,
+   "startAt": 0,
+   "endAt": 0
   }
+ }
 }

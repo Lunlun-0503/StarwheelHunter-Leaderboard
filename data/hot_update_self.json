@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "ver": "86.4.29",
- "verNum": 864029,
- "url": "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.29-self.pkg",
+ "ver": "86.4.31",
+ "verNum": 864031,
+ "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31-self.pkg",
  "urls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.29-self.pkg",
-  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.29-self.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.29-self.pkg"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31-self.pkg",
+  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31-self.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31-self.pkg"
  ],
- "size": 26741345,
- "sha256": "58631a5cf133c5efba0634eff98aa1cd0965f14b850316303faf07ff2c89791b",
- "notes": "v86.4.29 自签线路：主城去翅膀 · 深渊恢复",
+ "size": 26745064,
+ "sha256": "4f74c075022fc98356e78eb3409e024daa752581a13ede6bdb01f756d7977499",
+ "notes": "v86.4.31 自签线路：大厅走动拖尾流光放大 · 光环加大",
  "minShell": 86205,
- "publishedAt": "2026-12-30T05:55:00Z",
- "tag": "hot-v86.4.29",
- "asset": "xinglun-hot-86.4.29-self.pkg",
- "force": true
+ "publishedAt": "2026-12-30T11:05:00Z",
+ "tag": "hot-v86.4.31",
+ "asset": "xinglun-hot-86.4.31-self.pkg",
+ "force": false
 }
