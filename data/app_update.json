@@ -1,1 +1,19 @@
-ewogICJzY2hlbWEiOiAxLAogICJ2ZXJzaW9uQ29kZSI6IDg2MjA1LAogICJ2ZXJzaW9uTmFtZSI6ICI4Ni4yLjUiLAogICJhcGtVcmwiOiAiaHR0cHM6Ly9naHByb3h5Lm5ldC9odHRwczovL2dpdGh1Yi5jb20vbHVubHVuLTA1MDMvU3RhcndoZWVsSHVudGVyLUxlYWRlcmJvYXJkL3JlbGVhc2VzL2Rvd25sb2FkL2FwcC12ODYuMi41L3hpbmdsdW4taHVudGVyLTg2LjIuNS5hcGsiLAogICJ1cmxzIjogWwogICAgImh0dHBzOi8vZ2hwcm94eS5uZXQvaHR0cHM6Ly9naXRodWIuY29tL2x1bmx1bi0wNTAzL1N0YXJ3aGVlbEh1bnRlci1MZWFkZXJib2FyZC9yZWxlYXNlcy9kb3dubG9hZC9hcHAtdjg2LjIuNS94aW5nbHVuLWh1bnRlci04Ni4yLjUuYXBrIiwKICAgICJodHRwczovL2doLXByb3h5LmNvbS9odHRwczovL2dpdGh1Yi5jb20vbHVubHVuLTA1MDMvU3RhcndoZWVsSHVudGVyLUxlYWRlcmJvYXJkL3JlbGVhc2VzL2Rvd25sb2FkL2FwcC12ODYuMi41L3hpbmdsdW4taHVudGVyLTg2LjIuNS5hcGsiLAogICAgImh0dHBzOi8vZ2l0aHViLmNvbS9sdW5sdW4tMDUwMy9TdGFyd2hlZWxIdW50ZXItTGVhZGVyYm9hcmQvcmVsZWFzZXMvZG93bmxvYWQvYXBwLXY4Ni4yLjUveGluZ2x1bi1odW50ZXItODYuMi41LmFwayIsCiAgICAiaHR0cHM6Ly9naHByb3h5Lm5ldC9odHRwczovL2dpdGh1Yi5jb20vbmFuajM1MDQtZG90Y29tL1N0YXJ3aGVlbEh1bnRlci1MZWFkZXJib2FyZC9yZWxlYXNlcy9kb3dubG9hZC9hcHAtdjg2LjIuNS94aW5nbHVuLWh1bnRlci04Ni4yLjUuYXBrIiwKICAgICJodHRwczovL2doLXByb3h5LmNvbS9odHRwczovL2dpdGh1Yi5jb20vbmFuajM1MDQtZG90Y29tL1N0YXJ3aGVlbEh1bnRlci1MZWFkZXJib2FyZC9yZWxlYXNlcy9kb3dubG9hZC9hcHAtdjg2LjIuNS94aW5nbHVuLWh1bnRlci04Ni4yLjUuYXBrIiwKICAgICJodHRwczovL2dpdGh1Yi5jb20vbmFuajM1MDQtZG90Y29tL1N0YXJ3aGVlbEh1bnRlci1MZWFkZXJib2FyZC9yZWxlYXNlcy9kb3dubG9hZC9hcHAtdjg2LjIuNS94aW5nbHVuLWh1bnRlci04Ni4yLjUuYXBrIgogIF0sCiAgInNpemUiOiAyNDYwNTE5OCwKICAic2hhMjU2IjogIjBmZWYxYjdmZWNkMjM1M2MxMDllOTQ2MmFhOGYzZjVmZGRjNjlmMjA4MDJhODkzNzI2NTQxN2YxMDAwNmZjMTYiLAogICJub3RlcyI6ICLmnIDmlrDniYjmnKwgdjg2LjIuNyDlt7Llj5HluIPvvJrlhZHmjaLnoIHmlK/mjIHjgIzmmJ/ova7lpJzCt+mSu+efsyAvIOaYn+i+ieOAjeOAgueCueWuieijheabtOaWsOWIsOacrOWMhe+8jOmmluasoeWQr+WKqOS8muiHquWKqOaOpeaUtiB2ODYuMi43IOa4uOaIj+S4u+S9k+OAgiIsCiAgImZvcmNlIjogdHJ1ZSwKICAicHVibGlzaGVkQXQiOiAiMjAyNi0xMi0zMFQwMToxOTowOSswODowMCIsCiAgInRhZyI6ICJhcHAtdjg2LjIuNSIsCiAgImFzc2V0IjogInhpbmdsdW4taHVudGVyLTg2LjIuNS5hcGsiCn0=
+{
+ "schema": 1,
+ "versionCode": 86205,
+ "versionName": "86.2.5",
+ "apkUrl": "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/apk/xinglun-86422.apk",
+ "urls": [
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/apk/xinglun-86422.apk",
+  "https://ghproxy.net/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/app-v86.4.22/xinglun-hunter-86.4.22.apk",
+  "https://gh-proxy.com/https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/app-v86.4.22/xinglun-hunter-86.4.22.apk",
+  "https://github.com/Lunlun-0503/StarwheelHunter-Leaderboard/releases/download/app-v86.4.22/xinglun-hunter-86.4.22.apk"
+ ],
+ "size": 27185678,
+ "sha256": "960e87011f331f316253103528e7b480147952be7f5e48b56206cfa6176b0df5",
+ "notes": "v86.4.22 修复包：已修好“点开就强退”（旧自签包 dex 校验和不合法）。装这个包可直接进入游戏，无需再等热更；旧的自签包可覆盖安装，不用卸载、存档不清空。",
+ "force": false,
+ "publishedAt": "2026-12-30T09:54:30+08:00",
+ "tag": "app-v86.4.22",
+ "asset": "xinglun-hunter-86.4.22.apk"
+}
