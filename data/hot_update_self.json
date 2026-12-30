@@ -8,11 +8,11 @@
   "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31-self.pkg",
   "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31-self.pkg"
  ],
- "size": 26745064,
- "sha256": "4f74c075022fc98356e78eb3409e024daa752581a13ede6bdb01f756d7977499",
+ "size": 26745302,
+ "sha256": "8bb12606c93ab94bc00f4bc660e7351dbf72d160d9623d20650f4f5d5d57f1b4",
  "notes": "v86.4.31 自签线路：大厅走动拖尾流光放大 · 光环加大",
  "minShell": 86205,
- "publishedAt": "2026-12-30T11:05:00Z",
+ "publishedAt": "2026-12-30T11:20:00Z",
  "tag": "hot-v86.4.31",
  "asset": "xinglun-hot-86.4.31-self.pkg",
  "force": false

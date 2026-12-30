@@ -8,11 +8,11 @@
   "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31.pkg",
   "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.31.pkg"
  ],
- "size": 26745044,
- "sha256": "507a373bbcc56fcee28a852a2a1183d3a3beef11df54ee56a83d7e36f9c91f68",
- "notes": "v86.4.31 大厅走动拖尾流光放大 · 三层光环加大 22% · 身后拖尾光斑 · 修复离线互相打架的旧清单",
+ "size": 26745282,
+ "sha256": "e0ecb8d1f596194d88cd9331217679e6a788cf76d3d9e30d77dd6f572f2ba3d6",
+ "notes": "v86.4.31 大厅走动拖尾流光放大 · 三层光环加大 22% · 身后拖尾光斑（主城与赌场都生效）",
  "minShell": 86205,
- "publishedAt": "2026-12-30T11:05:00Z",
+ "publishedAt": "2026-12-30T11:20:00Z",
  "tag": "hot-v86.4.31",
  "asset": "xinglun-hot-86.4.31.pkg",
  "force": false
