@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "ver": "86.4.36",
- "verNum": 864036,
- "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.36-self.pkg",
+ "ver": "86.4.37",
+ "verNum": 864037,
+ "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.37-self.pkg",
  "urls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.36-self.pkg",
-  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.36-self.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.36-self.pkg"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.37-self.pkg",
+  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.37-self.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.37-self.pkg"
  ],
- "size": 26755678,
- "sha256": "c53bcd0d1a1d42a4e6e5a3b8a6e2e6a363525fec3122bc278d8e832072122938",
- "notes": "v86.4.36 自签线路：少林足球活动倍率实时生效",
+ "size": 26756177,
+ "sha256": "6f674f9046095bb1d5fef25b4000e6157a8947a5a3431da3891c9cf6d1020dcb",
+ "notes": "v86.4.37 自签线路：少林足球倍率档位放开至百倍/五百倍/千倍/五千倍/万倍",
  "minShell": 86205,
- "publishedAt": "2026-12-31T01:11:07Z",
- "tag": "hot-v86.4.36",
- "asset": "xinglun-hot-86.4.36-self.pkg",
+ "publishedAt": "2026-12-31T01:18:50Z",
+ "tag": "hot-v86.4.37",
+ "asset": "xinglun-hot-86.4.37-self.pkg",
  "force": false
 }
