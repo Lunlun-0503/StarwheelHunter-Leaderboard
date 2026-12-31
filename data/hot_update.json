@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "ver": "86.4.35",
- "verNum": 864035,
- "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.35.pkg",
+ "ver": "86.4.36",
+ "verNum": 864036,
+ "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.36.pkg",
  "urls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.35.pkg",
-  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.35.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.35.pkg"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.36.pkg",
+  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.36.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.36.pkg"
  ],
- "size": 26754493,
- "sha256": "cac77080c34c8fdaf933c838aae8d72cb1c9a426f945f9df99e41e285dfa6c54",
- "notes": "v86.4.35 三处场景不再弹「新版本下载中」进度气泡 · 检测器实时拦截外壳残留旧任务",
+ "size": 26755678,
+ "sha256": "10544357af39c2f6873783df3f5a686cbd895dbab8edb1c32935c58a8b23e0ba",
+ "notes": "v86.4.36 后台「少林足球」控制通道接入 · 限时活动倍率实时生效",
  "minShell": 86205,
- "publishedAt": "2026-12-30T12:01:08Z",
- "tag": "hot-v86.4.35",
- "asset": "xinglun-hot-86.4.35.pkg",
+ "publishedAt": "2026-12-31T01:11:07Z",
+ "tag": "hot-v86.4.36",
+ "asset": "xinglun-hot-86.4.36.pkg",
  "force": false
 }
