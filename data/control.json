@@ -1,36 +1,40 @@
 {
- "schema": 1,
- "seq": 1798651130042,
- "updatedAt": "2026-12-31T01:18:50Z",
- "maintenance": {
-  "on": false,
-  "onlyOld": true,
-  "text": "维护中",
-  "since": 0
- },
- "notice": {
-  "id": "v864037",
-  "text": "【本次更新 v86.4.37】少林足球活动倍率档位更新为 ×100 百倍 / ×500 五百倍 / ×1000 千倍 / ×5000 五千倍 / ×10000 万倍；活动开启且在有效期内，机台派彩按所选倍率加成结算，结束或后台关闭后立即复位，指令实时下发无需重进。",
-  "until": 0
- },
- "acts": {
-  "bs": {
-   "on": true,
-   "mult": 100,
-   "startAt": 1798599677146,
-   "endAt": 0
+  "schema": 1,
+  "seq": 1798682076346,
+  "updatedAt": "2026-12-31T01:54:36.346Z",
+  "maintenance": {
+    "on": false,
+    "onlyOld": false,
+    "text": "维护中",
+    "since": 0
   },
-  "coin": {
-   "on": false,
-   "mul": 2,
-   "startAt": 0,
-   "endAt": 0
+  "notice": {
+    "id": "",
+    "text": "",
+    "until": 0
   },
-  "soccer": {
-   "on": false,
-   "mul": 100,
-   "startAt": 0,
-   "endAt": 0
+  "acts": {
+    "bs": {
+      "on": true,
+      "mult": 100,
+      "startAt": 1798676733248,
+      "endAt": 0
+    },
+    "coin": {
+      "on": false,
+      "mul": 2,
+      "startAt": 0,
+      "endAt": 0
+    },
+    "soccer": {
+      "on": true,
+      "mul": 1000,
+      "startAt": 1798682076341,
+      "endAt": 1798685676341
+    }
+  },
+  "redeem": {
+    "at": 1798682070694,
+    "n": 63
   }
- }
 }
