@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "ver": "86.4.37",
- "verNum": 864037,
- "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.37-self.pkg",
+ "ver": "86.4.38",
+ "verNum": 864038,
+ "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.38-self.pkg",
  "urls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.37-self.pkg",
-  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.37-self.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.37-self.pkg"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.38-self.pkg",
+  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.38-self.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.38-self.pkg"
  ],
- "size": 26756177,
- "sha256": "6f674f9046095bb1d5fef25b4000e6157a8947a5a3431da3891c9cf6d1020dcb",
- "notes": "v86.4.37 自签线路：少林足球倍率档位放开至百倍/五百倍/千倍/五千倍/万倍",
+ "size": 26804625,
+ "sha256": "be9363eab7a7f19aa136b91d4079451f8b995000606f98e438ff01e8840d3c84",
+ "notes": "v86.4.38 自签线路：大厅人物光环外圈新增红色逆旋尖刺光环",
  "minShell": 86205,
- "publishedAt": "2026-12-31T01:18:50Z",
- "tag": "hot-v86.4.37",
- "asset": "xinglun-hot-86.4.37-self.pkg",
+ "publishedAt": "2026-12-31T06:34:48Z",
+ "tag": "hot-v86.4.38",
+ "asset": "xinglun-hot-86.4.38-self.pkg",
  "force": false
 }

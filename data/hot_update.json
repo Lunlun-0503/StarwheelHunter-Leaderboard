@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "ver": "86.4.37",
- "verNum": 864037,
- "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.37.pkg",
+ "ver": "86.4.38",
+ "verNum": 864038,
+ "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.38.pkg",
  "urls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.37.pkg",
-  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.37.pkg",
-  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.37.pkg"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.38.pkg",
+  "https://ghproxy.net/https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.38.pkg",
+  "https://raw.githubusercontent.com/Lunlun-0503/StarwheelHunter-Leaderboard/main/data/pkg/xinglun-hot-86.4.38.pkg"
  ],
- "size": 26756177,
- "sha256": "7961d97da8a952de0f6bf2726f76bd017e5d84d9a482e153a5ad802027118a18",
- "notes": "v86.4.37 少林足球活动倍率档位放开至 ×100 / ×500 / ×1000 / ×5000 / ×10000",
+ "size": 26804625,
+ "sha256": "96c78a88347f63746a8718322a4412490abe5df7db05266adfad603371087e5f",
+ "notes": "v86.4.38 大厅人物光环外圈新增红色逆旋尖刺光环（逆时针转动）",
  "minShell": 86205,
- "publishedAt": "2026-12-31T01:18:50Z",
- "tag": "hot-v86.4.37",
- "asset": "xinglun-hot-86.4.37.pkg",
+ "publishedAt": "2026-12-31T06:34:48Z",
+ "tag": "hot-v86.4.38",
+ "asset": "xinglun-hot-86.4.38.pkg",
  "force": false
 }
