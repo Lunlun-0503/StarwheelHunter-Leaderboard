@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T08:27:00.514Z",
+  "updatedAt": "2027-01-01T09:02:57.384Z",
   "codes": {
     "XL6-4AFV-C2WS": {
       "title": "老玩家专属补偿",
@@ -817,34 +817,6 @@
       "createdAt": 1798579300557
     },
     "XH-74NN-DSS8": {
-      "title": "全服福利",
-      "note": "",
-      "gold": 0,
-      "chips": 0,
-      "shards": 0,
-      "talis": 0,
-      "diamond": 1000,
-      "stardust": 10000,
-      "uids": [],
-      "maxUses": 1,
-      "expiresAt": 0,
-      "createdAt": 1798579463838
-    },
-    "XH-Y3PF-V4XL": {
-      "title": "全服福利",
-      "note": "",
-      "gold": 0,
-      "chips": 0,
-      "shards": 0,
-      "talis": 0,
-      "diamond": 1000,
-      "stardust": 10000,
-      "uids": [],
-      "maxUses": 1,
-      "expiresAt": 0,
-      "createdAt": 1798579463838
-    },
-    "XH-7QGU-8U73": {
       "title": "全服福利",
       "note": "",
       "gold": 0,
